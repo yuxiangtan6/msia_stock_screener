@@ -1,0 +1,1456 @@
+
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>马股每日趋势筛选</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 30px; background: #f7f7f7; }
+    h1 { color: #222; }
+    h2 { color: #444; margin-top: 40px; }
+    table { border-collapse: collapse; width: 100%; background: white; }
+    th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+    th { background: #333; color: white; cursor: pointer; user-select: none; }
+    th:hover { background: #555; }
+    tr:nth-child(even) { background: #f2f2f2; }
+    .timestamp { color: #888; font-size: 14px; }
+</style>
+
+<script>
+function sortTable(tableId, colIndex, isNumeric) {
+    const table = document.getElementById(tableId);
+    const rows = Array.from(table.querySelectorAll('tr')).slice(1);
+    const asc = table.dataset.sortCol == colIndex ? table.dataset.sortDir !== 'asc' : true;
+    rows.sort((a, b) => {
+        let x = a.cells[colIndex], y = b.cells[colIndex];
+        if (!x || !y) return 0;
+        if (isNumeric) {
+            let xv = parseFloat(x.dataset.sort ?? x.innerText);
+            let yv = parseFloat(y.dataset.sort ?? y.innerText);
+            if (isNaN(xv)) xv = -Infinity;
+            if (isNaN(yv)) yv = -Infinity;
+            return asc ? xv - yv : yv - xv;
+        } else {
+            return asc ? x.innerText.localeCompare(y.innerText) : y.innerText.localeCompare(x.innerText);
+        }
+    });
+    rows.forEach(r => table.appendChild(r));
+    table.dataset.sortCol = colIndex;
+    table.dataset.sortDir = asc ? 'asc' : 'desc';
+}
+</script>
+
+</head>
+<body>
+    <h1>马股每日趋势筛选清单</h1>
+    <p class="timestamp">更新时间: 2026-12-02 07:15</p>
+
+    <div style="background:#f0f0f0; border-left: 6px solid #cc0000; padding: 15px 20px; margin: 20px 0; font-size: 16px;">
+        <strong>📊 今日大盘宽度：</strong>31.4% (326/1038 只股票站上EMA30) — 大盘偏弱，建议保守，减少新仓位
+    </div>
+
+    <h2>🟢 今日触发信号（Entry Signal）— 3 只</h2>
+    <table id="table1">
+        <tr><th onclick="sortTable('table1',0,false)">代码 ⇅</th><th onclick="sortTable('table1',1,false)">公司名称 ⇅</th><th onclick="sortTable('table1',2,false)">行业 ⇅</th><th onclick="sortTable('table1',3,true)">价格 (RM) ⇅</th><th onclick="sortTable('table1',4,true)">市值 (RM) ⇅</th><th onclick="sortTable('table1',5,true)">当日成交额 (RM) ⇅</th><th onclick="sortTable('table1',6,true)">距离EMA30% ⇅</th><th onclick="sortTable('table1',7,false)">行业趋势 ⇅</th></tr>
+        
+        <tr>
+            <td>0287.KL</td>
+            <td>SSF</td>
+            <td>Retailers</td>
+            <td data-sort="0.38999998569488525">0.39</td>
+            <td data-sort="288000000.0">288.00M</td>
+            <td data-sort="579110.9787583351">579,111</td>
+            <td data-sort="2.472360081228571">2.47%</td>
+            <td>上升趋势 (13/24)</td>
+            
+        </tr>
+        <tr>
+            <td>6254.KL</td>
+            <td>PDZ</td>
+            <td>Transportation & Logistics Services</td>
+            <td data-sort="0.03500000014901161">0.04</td>
+            <td data-sort="17700000.0">17.70M</td>
+            <td data-sort="1253.0000053346157">1,253</td>
+            <td data-sort="14.32250336064519">14.32%</td>
+            <td>偏弱/盘整 (15/32)</td>
+            
+        </tr>
+        <tr>
+            <td>9199.KL</td>
+            <td>LYSAGHT</td>
+            <td>Metals</td>
+            <td data-sort="2.4000000953674316">2.40</td>
+            <td data-sort="99000000.0">99.00M</td>
+            <td data-sort="240.00000953674316">240</td>
+            <td data-sort="1.1661355616208928">1.17%</td>
+            <td>偏弱/盘整 (18/47)</td>
+            
+        </tr>
+    </table>
+
+    <h2>🟡 等待突破中（阶段2：回踩支撑）— 57 只</h2>
+    <table id="table2">
+        <tr><th onclick="sortTable('table2',0,false)">代码 ⇅</th><th onclick="sortTable('table2',1,false)">公司名称 ⇅</th><th onclick="sortTable('table2',2,false)">行业 ⇅</th><th onclick="sortTable('table2',3,true)">价格 (RM) ⇅</th><th onclick="sortTable('table2',4,true)">市值 (RM) ⇅</th><th onclick="sortTable('table2',5,true)">当日成交额 (RM) ⇅</th><th onclick="sortTable('table2',6,true)">距离EMA30% ⇅</th><th onclick="sortTable('table2',7,false)">行业趋势 ⇅</th></tr>
+        
+        <tr>
+            <td>0011.KL</td>
+            <td>BTECH</td>
+            <td>Gas, Water & Multi-Utilities</td>
+            <td data-sort="0.2549999952316284">0.25</td>
+            <td data-sort="65500000.0">65.50M</td>
+            <td data-sort="11219.99979019165">11,220</td>
+            <td data-sort="-3.9123335900363725">-3.91%</td>
+            <td>偏弱/盘整 (2/9)</td>
+            
+        </tr>
+        <tr>
+            <td>0029.KL</td>
+            <td>DIGISTA</td>
+            <td>Digital Services</td>
+            <td data-sort="0.02500000037252903">0.03</td>
+            <td data-sort="27900000.0">27.90M</td>
+            <td data-sort="3125.0000465661287">3,125</td>
+            <td data-sort="-25.95480588772921">-25.95%</td>
+            <td>偏弱/盘整 (6/27)</td>
+            
+        </tr>
+        <tr>
+            <td>0069.KL</td>
+            <td>VINVEST</td>
+            <td>Software</td>
+            <td data-sort="0.02500000037252903">0.03</td>
+            <td data-sort="19400000.0">19.40M</td>
+            <td data-sort="24555.000365898013">24,555</td>
+            <td data-sort="-1.7028093451721595">-1.70%</td>
+            <td>偏弱/盘整 (2/30)</td>
+            
+        </tr>
+        <tr>
+            <td>0078.KL</td>
+            <td>GDEX</td>
+            <td>Transportation & Logistics Services</td>
+            <td data-sort="0.12999999523162842">0.13</td>
+            <td data-sort="761600000.0">761.60M</td>
+            <td data-sort="14039.99948501587">14,040</td>
+            <td data-sort="-0.9423918864624804">-0.94%</td>
+            <td>偏弱/盘整 (15/32)</td>
+            
+        </tr>
+        <tr>
+            <td>0081.KL</td>
+            <td>REKATECH</td>
+            <td>Industrial Services</td>
+            <td data-sort="0.029999999329447746">0.03</td>
+            <td data-sort="14800000.0">14.80M</td>
+            <td data-sort="2.9999999329447746">3</td>
+            <td data-sort="1.5620244941980792">1.56%</td>
+            <td>偏弱/盘整 (23/61)</td>
+            
+        </tr>
+        <tr>
+            <td>0082.KL</td>
+            <td>GPACKET</td>
+            <td>Telecommunications Service Providers</td>
+            <td data-sort="0.009999999776482582">0.01</td>
+            <td data-sort="39000000.0">39.00M</td>
+            <td data-sort="112854.99747749418">112,855</td>
+            <td data-sort="-30.346905773110866">-30.35%</td>
+            <td>偏弱/盘整 (5/13)</td>
+            
+        </tr>
+        <tr>
+            <td>0092.KL</td>
+            <td>MTOUCHE</td>
+            <td>Telecommunications Service Providers</td>
+            <td data-sort="0.02500000037252903">0.03</td>
+            <td data-sort="18500000.0">18.50M</td>
+            <td data-sort="400.0000059604645">400</td>
+            <td data-sort="1.609134978495836">1.61%</td>
+            <td>偏弱/盘整 (5/13)</td>
+            
+        </tr>
+        <tr>
+            <td>0127.KL</td>
+            <td>JHM</td>
+            <td>Semiconductors</td>
+            <td data-sort="0.49000000953674316">0.49</td>
+            <td data-sort="324200000.0">324.20M</td>
+            <td data-sort="667037.0129823685">667,037</td>
+            <td data-sort="-5.0781488582905325">-5.08%</td>
+            <td>偏弱/盘整 (1/19)</td>
+            
+        </tr>
+        <tr>
+            <td>0133.KL</td>
+            <td>SANICHI</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="0.09000000357627869">0.09</td>
+            <td data-sort="18000000.0">18.00M</td>
+            <td data-sort="2700.0001072883606">2,700</td>
+            <td data-sort="-5.202408469120733">-5.20%</td>
+            <td>偏弱/盘整 (19/65)</td>
+            
+        </tr>
+        <tr>
+            <td>0158.KL</td>
+            <td>SCC</td>
+            <td>Consumer Services</td>
+            <td data-sort="0.20000000298023224">0.20</td>
+            <td data-sort="32500000.0">32.50M</td>
+            <td data-sort="540.000008046627">540</td>
+            <td data-sort="-6.31981350475286">-6.32%</td>
+            <td>上升趋势 (18/28)</td>
+            
+        </tr>
+        <tr>
+            <td>0160.KL</td>
+            <td>HHHCORP</td>
+            <td>Industrial Services</td>
+            <td data-sort="0.10000000149011612">0.10</td>
+            <td data-sort="41900000.0">41.90M</td>
+            <td data-sort="500.0000074505806">500</td>
+            <td data-sort="-3.8307520262522354">-3.83%</td>
+            <td>偏弱/盘整 (23/61)</td>
+            
+        </tr>
+        <tr>
+            <td>0171.KL</td>
+            <td>PLABS</td>
+            <td>Agricultural Products</td>
+            <td data-sort="0.22499999403953552">0.22</td>
+            <td data-sort="61900000.0">61.90M</td>
+            <td data-sort="44.999998807907104">45</td>
+            <td data-sort="-0.495848178493948">-0.50%</td>
+            <td>偏弱/盘整 (6/18)</td>
+            
+        </tr>
+        <tr>
+            <td>0195.KL</td>
+            <td>BINACOM</td>
+            <td>Telecommunications Service Providers</td>
+            <td data-sort="0.06499999761581421">0.06</td>
+            <td data-sort="48300000.0">48.30M</td>
+            <td data-sort="3958.4998548030853">3,958</td>
+            <td data-sort="-5.18486736932922">-5.18%</td>
+            <td>偏弱/盘整 (5/13)</td>
+            
+        </tr>
+        <tr>
+            <td>0211.KL</td>
+            <td>TASHIN</td>
+            <td>Metals</td>
+            <td data-sort="0.1850000023841858">0.19</td>
+            <td data-sort="64599999.99999999">64.60M</td>
+            <td data-sort="1868.5000240802765">1,869</td>
+            <td data-sort="-3.4447884372977584">-3.44%</td>
+            <td>偏弱/盘整 (18/47)</td>
+            
+        </tr>
+        <tr>
+            <td>0246.KL</td>
+            <td>CNERGEN</td>
+            <td>Technology Equipment</td>
+            <td data-sort="1.090000033378601">1.09</td>
+            <td data-sort="462300000.0">462.30M</td>
+            <td data-sort="1145045.0350642204">1.15M</td>
+            <td data-sort="-0.2433569445362761">-0.24%</td>
+            <td>偏弱/盘整 (3/33)</td>
+            
+        </tr>
+        <tr>
+            <td>0271.KL</td>
+            <td>WELLS</td>
+            <td>Food & Beverages</td>
+            <td data-sort="0.6150000095367432">0.62</td>
+            <td data-sort="448600000.0">448.60M</td>
+            <td data-sort="2952.000045776367">2,952</td>
+            <td data-sort="0.4246490216875609">0.42%</td>
+            <td>上升趋势 (25/49)</td>
+            
+        </tr>
+        <tr>
+            <td>0279.KL</td>
+            <td>SYNERGY</td>
+            <td>Houshold Goods</td>
+            <td data-sort="0.14499999582767487">0.14</td>
+            <td data-sort="87500000.0">87.50M</td>
+            <td data-sort="3030.4999127984047">3,030</td>
+            <td data-sort="-6.53663072966386">-6.54%</td>
+            <td>偏弱/盘整 (9/41)</td>
+            
+        </tr>
+        <tr>
+            <td>0295.KL</td>
+            <td>MTEC</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="1.0">1.00</td>
+            <td data-sort="989400000.0">989.40M</td>
+            <td data-sort="10200.0">10,200</td>
+            <td data-sort="-0.9761063499710667">-0.98%</td>
+            <td>偏弱/盘整 (19/65)</td>
+            
+        </tr>
+        <tr>
+            <td>0346.KL</td>
+            <td>SALIRAN</td>
+            <td>Industrial Services</td>
+            <td data-sort="0.19499999284744263">0.19</td>
+            <td data-sort="68900000.0">68.90M</td>
+            <td data-sort="19499.999284744263">19,500</td>
+            <td data-sort="-5.319666956898888">-5.32%</td>
+            <td>偏弱/盘整 (23/61)</td>
+            
+        </tr>
+        <tr>
+            <td>0352.KL</td>
+            <td>WTEC</td>
+            <td>Industrial Services</td>
+            <td data-sort="0.125">0.12</td>
+            <td data-sort="62400000.0">62.40M</td>
+            <td data-sort="2937.5">2,938</td>
+            <td data-sort="0.0008166110699365303">0.00%</td>
+            <td>偏弱/盘整 (23/61)</td>
+            
+        </tr>
+        <tr>
+            <td>0362.KL</td>
+            <td>ASM</td>
+            <td>Industrial Services</td>
+            <td data-sort="0.12999999523162842">0.13</td>
+            <td data-sort="69500000.0">69.50M</td>
+            <td data-sort="6499.999761581421">6,500</td>
+            <td data-sort="1.5308301086405796">1.53%</td>
+            <td>偏弱/盘整 (23/61)</td>
+            
+        </tr>
+        <tr>
+            <td>0367.KL</td>
+            <td>ENPRO</td>
+            <td>Energy, Infrastructure, Equipment & Services</td>
+            <td data-sort="0.23999999463558197">0.24</td>
+            <td data-sort="220500000.0">220.50M</td>
+            <td data-sort="17639.999605715275">17,640</td>
+            <td data-sort="-4.390742642328624">-4.39%</td>
+            <td>偏弱/盘整 (13/26)</td>
+            
+        </tr>
+        <tr>
+            <td>0469.KL</td>
+            <td>GTA</td>
+            <td>Industrial Services</td>
+            <td data-sort="0.23499999940395355">0.23</td>
+            <td data-sort="439100000.0">439.10M</td>
+            <td data-sort="170045.9995687008">170,046</td>
+            <td data-sort="0.5677329727946491">0.57%</td>
+            <td>偏弱/盘整 (23/61)</td>
+            
+        </tr>
+        <tr>
+            <td>2127.KL</td>
+            <td>COMFORT</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="0.1899999976158142">0.19</td>
+            <td data-sort="99100000.0">99.10M</td>
+            <td data-sort="70603.99911403656">70,604</td>
+            <td data-sort="0.630072977311723">0.63%</td>
+            <td>偏弱/盘整 (19/65)</td>
+            
+        </tr>
+        <tr>
+            <td>2143.KL</td>
+            <td>ECM</td>
+            <td>Other Financials</td>
+            <td data-sort="0.20999999344348907">0.21</td>
+            <td data-sort="101500000.0">101.50M</td>
+            <td data-sort="335.9999895095825">336</td>
+            <td data-sort="-1.4355763709090628">-1.44%</td>
+            <td>偏弱/盘整 (9/18)</td>
+            
+        </tr>
+        <tr>
+            <td>2305.KL</td>
+            <td>AYER</td>
+            <td>Property</td>
+            <td data-sort="7.800000190734863">7.80</td>
+            <td data-sort="542700000.0">542.70M</td>
+            <td data-sort="46800.00114440918">46,800</td>
+            <td data-sort="0.8108957804965541">0.81%</td>
+            <td>偏弱/盘整 (25/96)</td>
+            
+        </tr>
+        <tr>
+            <td>4081.KL</td>
+            <td>PMCORP</td>
+            <td>Travel, Leisure & Hospitality</td>
+            <td data-sort="0.04500000178813934">0.05</td>
+            <td data-sort="44200000.0">44.20M</td>
+            <td data-sort="10867.500431835651">10,868</td>
+            <td data-sort="-0.6754588661479122">-0.68%</td>
+            <td>偏弱/盘整 (6/31)</td>
+            
+        </tr>
+        <tr>
+            <td>4286.KL</td>
+            <td>SEAL</td>
+            <td>Property</td>
+            <td data-sort="0.6800000071525574">0.68</td>
+            <td data-sort="281100000.0">281.10M</td>
+            <td data-sort="3400.000035762787">3,400</td>
+            <td data-sort="0.5833870079446324">0.58%</td>
+            <td>偏弱/盘整 (25/96)</td>
+            
+        </tr>
+        <tr>
+            <td>5006.KL</td>
+            <td>VARIA</td>
+            <td>Construction</td>
+            <td data-sort="0.800000011920929">0.80</td>
+            <td data-sort="346000000.0">346.00M</td>
+            <td data-sort="10400.000154972076">10,400</td>
+            <td data-sort="-1.2167936303991302">-1.22%</td>
+            <td>偏弱/盘整 (21/75)</td>
+            
+        </tr>
+        <tr>
+            <td>5133.KL</td>
+            <td>PENERGY</td>
+            <td>Energy, Infrastructure, Equipment & Services</td>
+            <td data-sort="0.6499999761581421">0.65</td>
+            <td data-sort="218800000.0">218.80M</td>
+            <td data-sort="82029.99699115753">82,030</td>
+            <td data-sort="-0.22044474018290297">-0.22%</td>
+            <td>偏弱/盘整 (13/26)</td>
+            
+        </tr>
+        <tr>
+            <td>5163.KL</td>
+            <td>SEB</td>
+            <td>Industrial Engineering</td>
+            <td data-sort="0.6100000143051147">0.61</td>
+            <td data-sort="47200000.0">47.20M</td>
+            <td data-sort="1220.0000286102295">1,220</td>
+            <td data-sort="-0.21991676528366338">-0.22%</td>
+            <td>偏弱/盘整 (5/16)</td>
+            
+        </tr>
+        <tr>
+            <td>5204.KL</td>
+            <td>AWANTEC</td>
+            <td>Digital Services</td>
+            <td data-sort="0.23000000417232513">0.23</td>
+            <td data-sort="209300000.0">209.30M</td>
+            <td data-sort="58374.00105893612">58,374</td>
+            <td data-sort="-4.877260339174529">-4.88%</td>
+            <td>偏弱/盘整 (6/27)</td>
+            
+        </tr>
+        <tr>
+            <td>5231.KL</td>
+            <td>PBSB</td>
+            <td>Consumer Services</td>
+            <td data-sort="0.10499999672174454">0.10</td>
+            <td data-sort="73000000.0">73.00M</td>
+            <td data-sort="2267.999929189682">2,268</td>
+            <td data-sort="-1.0801099335472406">-1.08%</td>
+            <td>上升趋势 (18/28)</td>
+            
+        </tr>
+        <tr>
+            <td>5238.KL</td>
+            <td>AAGB</td>
+            <td>Travel, Leisure & Hospitality</td>
+            <td data-sort="0.4399999976158142">0.44</td>
+            <td data-sort="2218200000.0">2.22B</td>
+            <td data-sort="2993495.9837794304">2.99M</td>
+            <td data-sort="-6.764209418029964">-6.76%</td>
+            <td>偏弱/盘整 (6/31)</td>
+            
+        </tr>
+        <tr>
+            <td>5260.KL</td>
+            <td>OWG</td>
+            <td>Travel, Leisure & Hospitality</td>
+            <td data-sort="0.17000000178813934">0.17</td>
+            <td data-sort="82600000.0">82.60M</td>
+            <td data-sort="17.000000178813934">17</td>
+            <td data-sort="-3.6908767642763975">-3.69%</td>
+            <td>偏弱/盘整 (6/31)</td>
+            
+        </tr>
+        <tr>
+            <td>5264.KL</td>
+            <td>MALAKOF</td>
+            <td>Electricity</td>
+            <td data-sort="0.7699999809265137">0.77</td>
+            <td data-sort="3950000000.0">3.95B</td>
+            <td data-sort="680294.9831485748">680,295</td>
+            <td data-sort="-1.2869214821982227">-1.29%</td>
+            <td>偏弱/盘整 (1/2)</td>
+            
+        </tr>
+        <tr>
+            <td>5271.KL</td>
+            <td>PECCA</td>
+            <td>Auto Parts</td>
+            <td data-sort="1.399999976158142">1.40</td>
+            <td data-sort="1022700000.0">1.02B</td>
+            <td data-sort="1123359.9808692932">1.12M</td>
+            <td data-sort="-1.015455327283703">-1.02%</td>
+            <td>偏弱/盘整 (2/16)</td>
+            
+        </tr>
+        <tr>
+            <td>5345.KL</td>
+            <td>GEOHAN</td>
+            <td>Construction</td>
+            <td data-sort="0.27000001072883606">0.27</td>
+            <td data-sort="118800000.0">118.80M</td>
+            <td data-sort="17793.000707030296">17,793</td>
+            <td data-sort="-0.8206620888568223">-0.82%</td>
+            <td>偏弱/盘整 (21/75)</td>
+            
+        </tr>
+        <tr>
+            <td>5614.KL</td>
+            <td>NHB</td>
+            <td>Renewable Energy</td>
+            <td data-sort="1.3899999856948853">1.39</td>
+            <td data-sort="222300000.0">222.30M</td>
+            <td data-sort="188622.99805879593">188,623</td>
+            <td data-sort="-0.6097560240122305">-0.61%</td>
+            <td>偏弱/盘整 (3/14)</td>
+            
+        </tr>
+        <tr>
+            <td>5843.KL</td>
+            <td>KPS</td>
+            <td>Diversified Industrials</td>
+            <td data-sort="0.6100000143051147">0.61</td>
+            <td data-sort="290200000.0">290.20M</td>
+            <td data-sort="59597.00139760971">59,597</td>
+            <td data-sort="1.517080482591461">1.52%</td>
+            <td>偏弱/盘整 (2/9)</td>
+            
+        </tr>
+        <tr>
+            <td>7005.KL</td>
+            <td>BIG</td>
+            <td>Diversified Industrials</td>
+            <td data-sort="0.550000011920929">0.55</td>
+            <td data-sort="36200000.0">36.20M</td>
+            <td data-sort="18480.000400543213">18,480</td>
+            <td data-sort="-3.09355017681757">-3.09%</td>
+            <td>偏弱/盘整 (2/9)</td>
+            
+        </tr>
+        <tr>
+            <td>7020.KL</td>
+            <td>ASTEEL</td>
+            <td>Metals</td>
+            <td data-sort="0.10999999940395355">0.11</td>
+            <td data-sort="45900000.0">45.90M</td>
+            <td data-sort="10.999999940395355">11</td>
+            <td data-sort="-2.4791357161122294">-2.48%</td>
+            <td>偏弱/盘整 (18/47)</td>
+            
+        </tr>
+        <tr>
+            <td>7052.KL</td>
+            <td>PADINI</td>
+            <td>Retailers</td>
+            <td data-sort="1.059999942779541">1.06</td>
+            <td data-sort="1036200000.0">1.04B</td>
+            <td data-sort="767333.9585781097">767,334</td>
+            <td data-sort="-0.4934582227185429">-0.49%</td>
+            <td>上升趋势 (13/24)</td>
+            
+        </tr>
+        <tr>
+            <td>7054.KL</td>
+            <td>AASIA</td>
+            <td>Plantation</td>
+            <td data-sort="0.10999999940395355">0.11</td>
+            <td data-sort="69200000.0">69.20M</td>
+            <td data-sort="10944.999940693378">10,945</td>
+            <td data-sort="-3.4288192082619737">-3.43%</td>
+            <td>偏弱/盘整 (18/40)</td>
+            
+        </tr>
+        <tr>
+            <td>7146.KL</td>
+            <td>AEM</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="0.04500000178813934">0.05</td>
+            <td data-sort="9700000.0">9.70M</td>
+            <td data-sort="22500.00089406967">22,500</td>
+            <td data-sort="-1.7450392810603208">-1.75%</td>
+            <td>偏弱/盘整 (19/65)</td>
+            
+        </tr>
+        <tr>
+            <td>7157.KL</td>
+            <td>CYL</td>
+            <td>Packaging Materials</td>
+            <td data-sort="0.2800000011920929">0.28</td>
+            <td data-sort="28500000.0">28.50M</td>
+            <td data-sort="5040.000021457672">5,040</td>
+            <td data-sort="-7.3483236769124884">-7.35%</td>
+            <td>偏弱/盘整 (7/20)</td>
+            
+        </tr>
+        <tr>
+            <td>7173.KL</td>
+            <td>TOYOVEN</td>
+            <td>Chemicals</td>
+            <td data-sort="0.24500000476837158">0.25</td>
+            <td data-sort="33200000.000000004">33.20M</td>
+            <td data-sort="89376.00173950195">89,376</td>
+            <td data-sort="0.42788464175956614">0.43%</td>
+            <td>偏弱/盘整 (4/24)</td>
+            
+        </tr>
+        <tr>
+            <td>7197.KL</td>
+            <td>GESHEN</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="1.25">1.25</td>
+            <td data-sort="533200000.00000006">533.20M</td>
+            <td data-sort="803625.0">803,625</td>
+            <td data-sort="-1.4183215610780568">-1.42%</td>
+            <td>偏弱/盘整 (19/65)</td>
+            
+        </tr>
+        <tr>
+            <td>7203.KL</td>
+            <td>WANGZNG</td>
+            <td>Houshold Goods</td>
+            <td data-sort="0.38499999046325684">0.38</td>
+            <td data-sort="63500000.0">63.50M</td>
+            <td data-sort="5851.999855041504">5,852</td>
+            <td data-sort="-0.4289004813506708">-0.43%</td>
+            <td>偏弱/盘整 (9/41)</td>
+            
+        </tr>
+        <tr>
+            <td>7245.KL</td>
+            <td>CITAGLB</td>
+            <td>Metals</td>
+            <td data-sort="1.1699999570846558">1.17</td>
+            <td data-sort="646800000.0">646.80M</td>
+            <td data-sort="339650.98754167557">339,651</td>
+            <td data-sort="0.5533038905787905">0.55%</td>
+            <td>偏弱/盘整 (18/47)</td>
+            
+        </tr>
+        <tr>
+            <td>7247.KL</td>
+            <td>SCGM</td>
+            <td>Packaging Materials</td>
+            <td data-sort="0.35499998927116394">0.35</td>
+            <td data-sort="61000000.0">61.00M</td>
+            <td data-sort="1197485.9638094902">1.20M</td>
+            <td data-sort="-0.27976110998035875">-0.28%</td>
+            <td>偏弱/盘整 (7/20)</td>
+            
+        </tr>
+        <tr>
+            <td>7439.KL</td>
+            <td>TECGUAN</td>
+            <td>Agricultural Products</td>
+            <td data-sort="1.7999999523162842">1.80</td>
+            <td data-sort="77000000.0">77.00M</td>
+            <td data-sort="21779.99942302704">21,780</td>
+            <td data-sort="-4.225346280314057">-4.23%</td>
+            <td>偏弱/盘整 (6/18)</td>
+            
+        </tr>
+        <tr>
+            <td>7471.KL</td>
+            <td>EDEN</td>
+            <td>Renewable Energy Electricity</td>
+            <td data-sort="0.15000000596046448">0.15</td>
+            <td data-sort="80900000.0">80.90M</td>
+            <td data-sort="990.0000393390656">990</td>
+            <td data-sort="-1.3502023479015322">-1.35%</td>
+            <td>偏弱/盘整 (0/2)</td>
+            
+        </tr>
+        <tr>
+            <td>7854.KL</td>
+            <td>TIMWELL</td>
+            <td>Wood & Wood Products</td>
+            <td data-sort="0.8849999904632568">0.88</td>
+            <td data-sort="191500000.0">191.50M</td>
+            <td data-sort="586312.4936819077">586,312</td>
+            <td data-sort="0.3396422139544657">0.34%</td>
+            <td>偏弱/盘整 (5/16)</td>
+            
+        </tr>
+        <tr>
+            <td>7889.KL</td>
+            <td>THRIVEN</td>
+            <td>Property</td>
+            <td data-sort="0.054999999701976776">0.05</td>
+            <td data-sort="32799999.999999996">32.80M</td>
+            <td data-sort="577.4999968707561">577</td>
+            <td data-sort="-6.3160188766498635">-6.32%</td>
+            <td>偏弱/盘整 (25/96)</td>
+            
+        </tr>
+        <tr>
+            <td>9075.KL</td>
+            <td>THETA</td>
+            <td>Digital Services</td>
+            <td data-sort="0.5350000262260437">0.54</td>
+            <td data-sort="76700000.0">76.70M</td>
+            <td data-sort="20383.500999212265">20,384</td>
+            <td data-sort="-2.782118729973616">-2.78%</td>
+            <td>偏弱/盘整 (6/27)</td>
+            
+        </tr>
+        <tr>
+            <td>9237.KL</td>
+            <td>SCIB</td>
+            <td>Building Materials</td>
+            <td data-sort="0.11999999731779099">0.12</td>
+            <td data-sort="91600000.0">91.60M</td>
+            <td data-sort="24479.99945282936">24,480</td>
+            <td data-sort="-1.3226561687063516">-1.32%</td>
+            <td>偏弱/盘整 (12/31)</td>
+            
+        </tr>
+    </table>
+
+    <h2>🔵 近期已突破（过去10天内触发过）— 66 只</h2>
+    <table id="table3">
+        <tr><th onclick="sortTable('table3',0,false)">代码 ⇅</th><th onclick="sortTable('table3',1,false)">公司名称 ⇅</th><th onclick="sortTable('table3',2,false)">行业 ⇅</th><th onclick="sortTable('table3',3,true)">价格 (RM) ⇅</th><th onclick="sortTable('table3',4,true)">市值 (RM) ⇅</th><th onclick="sortTable('table3',5,true)">当日成交额 (RM) ⇅</th><th onclick="sortTable('table3',6,true)">距离EMA30% ⇅</th><th onclick="sortTable('table3',7,false)">行业趋势 ⇅</th><th onclick="sortTable('table3',8,false)">突破日期 ⇅</th><th onclick="sortTable('table3',9,true)">距今 ⇅</th><th onclick="sortTable('table3',10,true)">突破后涨跌% ⇅</th></tr>
+        
+        <tr>
+            <td>0066.KL</td>
+            <td>VSOLAR</td>
+            <td>Software</td>
+            <td data-sort="0.04500000178813934">0.05</td>
+            <td data-sort="17400000.0">17.40M</td>
+            <td data-sort="4.500000178813934">5</td>
+            <td data-sort="8.146774835854268">8.15%</td>
+            <td>偏弱/盘整 (2/30)</td>
+            <td data-sort="20261126">2026-11-26</td><td data-sort="4">4天前</td><td data-sort="0.0">0.00%</td>
+        </tr>
+        <tr>
+            <td>0072.KL</td>
+            <td>ERDASAN</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="0.10499999672174454">0.10</td>
+            <td data-sort="24000000.0">24.00M</td>
+            <td data-sort="19183.499401062727">19,183</td>
+            <td data-sort="14.44179514186659">14.44%</td>
+            <td>偏弱/盘整 (19/65)</td>
+            <td data-sort="20261124">2026-11-24</td><td data-sort="5">5天前</td><td data-sort="10.526313725600916">10.53%</td>
+        </tr>
+        <tr>
+            <td>0079.KL</td>
+            <td>ALRICH</td>
+            <td>Software</td>
+            <td data-sort="0.03500000014901161">0.04</td>
+            <td data-sort="17200000.0">17.20M</td>
+            <td data-sort="696.5000029653311">697</td>
+            <td data-sort="-18.51166713579938">-18.51%</td>
+            <td>偏弱/盘整 (2/30)</td>
+            <td data-sort="20261127">2026-11-27</td><td data-sort="3">3天前</td><td data-sort="-22.22222498169641">-22.22%</td>
+        </tr>
+        <tr>
+            <td>0081.KL</td>
+            <td>REKATECH</td>
+            <td>Industrial Services</td>
+            <td data-sort="0.029999999329447746">0.03</td>
+            <td data-sort="14800000.0">14.80M</td>
+            <td data-sort="2.9999999329447746">3</td>
+            <td data-sort="1.5620244941980792">1.56%</td>
+            <td>偏弱/盘整 (23/61)</td>
+            <td data-sort="20261118">2026-11-18</td><td data-sort="6">6天前</td><td data-sort="-14.285716566504256">-14.29%</td>
+        </tr>
+        <tr>
+            <td>0093.KL</td>
+            <td>SOLUTN</td>
+            <td>Digital Services</td>
+            <td data-sort="0.0949999988079071">0.09</td>
+            <td data-sort="36400000.0">36.40M</td>
+            <td data-sort="62889.9992108345">62,890</td>
+            <td data-sort="8.480621608253365">8.48%</td>
+            <td>偏弱/盘整 (6/27)</td>
+            <td data-sort="20261118">2026-11-18</td><td data-sort="8">8天前</td><td data-sort="0.0">0.00%</td>
+        </tr>
+        <tr>
+            <td>0111.KL</td>
+            <td>K1</td>
+            <td>Technology Equipment</td>
+            <td data-sort="0.15000000596046448">0.15</td>
+            <td data-sort="116500000.0">116.50M</td>
+            <td data-sort="104040.00413417816">104,040</td>
+            <td data-sort="1.8482957936562239">1.85%</td>
+            <td>偏弱/盘整 (3/33)</td>
+            <td data-sort="20261127">2026-11-27</td><td data-sort="3">3天前</td><td data-sort="0.0">0.00%</td>
+        </tr>
+        <tr>
+            <td>0197.KL</td>
+            <td>WEGMANS</td>
+            <td>Houshold Goods</td>
+            <td data-sort="0.0949999988079071">0.09</td>
+            <td data-sort="52300000.0">52.30M</td>
+            <td data-sort="959.4999879598618">959</td>
+            <td data-sort="-7.475397868396297">-7.48%</td>
+            <td>偏弱/盘整 (9/41)</td>
+            <td data-sort="20261119">2026-11-19</td><td data-sort="4">4天前</td><td data-sort="-13.636364252114102">-13.64%</td>
+        </tr>
+        <tr>
+            <td>0198.KL</td>
+            <td>GDB</td>
+            <td>Construction</td>
+            <td data-sort="0.6100000143051147">0.61</td>
+            <td data-sort="438300000.0">438.30M</td>
+            <td data-sort="2539613.059556484">2.54M</td>
+            <td data-sort="10.104032988062043">10.10%</td>
+            <td>偏弱/盘整 (21/75)</td>
+            <td data-sort="20261127">2026-11-27</td><td data-sort="3">3天前</td><td data-sort="6.086961208985396">6.09%</td>
+        </tr>
+        <tr>
+            <td>0207.KL</td>
+            <td>MESTRON</td>
+            <td>Metals</td>
+            <td data-sort="0.10999999940395355">0.11</td>
+            <td data-sort="95100000.0">95.10M</td>
+            <td data-sort="45055.999755859375">45,056</td>
+            <td data-sort="3.6155798625481474">3.62%</td>
+            <td>偏弱/盘整 (18/47)</td>
+            <td data-sort="20261123">2026-11-23</td><td data-sort="7">7天前</td><td data-sort="0.0">0.00%</td>
+        </tr>
+        <tr>
+            <td>0211.KL</td>
+            <td>TASHIN</td>
+            <td>Metals</td>
+            <td data-sort="0.1850000023841858">0.19</td>
+            <td data-sort="64599999.99999999">64.60M</td>
+            <td data-sort="1868.5000240802765">1,869</td>
+            <td data-sort="-3.4447884372977584">-3.44%</td>
+            <td>偏弱/盘整 (18/47)</td>
+            <td data-sort="20261118">2026-11-18</td><td data-sort="3">3天前</td><td data-sort="-5.1282004256688785">-5.13%</td>
+        </tr>
+        <tr>
+            <td>0220.KL</td>
+            <td>OVH</td>
+            <td>Energy, Infrastructure, Equipment & Services</td>
+            <td data-sort="0.26499998569488525">0.26</td>
+            <td data-sort="103200000.0">103.20M</td>
+            <td data-sort="169626.49084329605">169,626</td>
+            <td data-sort="3.681884196869558">3.68%</td>
+            <td>偏弱/盘整 (13/26)</td>
+            <td data-sort="20261124">2026-11-24</td><td data-sort="5">5天前</td><td data-sort="1.9230751596258298">1.92%</td>
+        </tr>
+        <tr>
+            <td>0228.KL</td>
+            <td>HPPHB</td>
+            <td>Packaging Materials</td>
+            <td data-sort="0.3100000023841858">0.31</td>
+            <td data-sort="116600000.0">116.60M</td>
+            <td data-sort="133300.0010251999">133,300</td>
+            <td data-sort="8.099052709175705">8.10%</td>
+            <td>偏弱/盘整 (7/20)</td>
+            <td data-sort="20261110">2026-11-10</td><td data-sort="6">6天前</td><td data-sort="5.084751242024469">5.08%</td>
+        </tr>
+        <tr>
+            <td>0249.KL</td>
+            <td>LGMS</td>
+            <td>Digital Services</td>
+            <td data-sort="0.5">0.50</td>
+            <td data-sort="221200000.0">221.20M</td>
+            <td data-sort="230650.0">230,650</td>
+            <td data-sort="-2.816989495757964">-2.82%</td>
+            <td>偏弱/盘整 (6/27)</td>
+            <td data-sort="20261119">2026-11-19</td><td data-sort="9">9天前</td><td data-sort="-9.9099110709451">-9.91%</td>
+        </tr>
+        <tr>
+            <td>0269.KL</td>
+            <td>DSS</td>
+            <td>Packaging Materials</td>
+            <td data-sort="0.2549999952316284">0.25</td>
+            <td data-sort="112800000.0">112.80M</td>
+            <td data-sort="3824.9999284744263">3,825</td>
+            <td data-sort="3.5884791162146055">3.59%</td>
+            <td>偏弱/盘整 (7/20)</td>
+            <td data-sort="20261126">2026-11-26</td><td data-sort="2">2天前</td><td data-sort="1.9999980926513672">2.00%</td>
+        </tr>
+        <tr>
+            <td>0271.KL</td>
+            <td>WELLS</td>
+            <td>Food & Beverages</td>
+            <td data-sort="0.6150000095367432">0.62</td>
+            <td data-sort="448600000.0">448.60M</td>
+            <td data-sort="2952.000045776367">2,952</td>
+            <td data-sort="0.4246490216875609">0.42%</td>
+            <td>上升趋势 (25/49)</td>
+            <td data-sort="20261118">2026-11-18</td><td data-sort="9">9天前</td><td data-sort="-1.5999984741210938">-1.60%</td>
+        </tr>
+        <tr>
+            <td>0280.KL</td>
+            <td>MBN</td>
+            <td>Consumer Services</td>
+            <td data-sort="0.17000000178813934">0.17</td>
+            <td data-sort="56000000.0">56.00M</td>
+            <td data-sort="17.000000178813934">17</td>
+            <td data-sort="5.196681629168095">5.20%</td>
+            <td>上升趋势 (18/28)</td>
+            <td data-sort="20261201">2026-12-01</td><td data-sort="1">1天前</td><td data-sort="3.030300019967555">3.03%</td>
+        </tr>
+        <tr>
+            <td>0299.KL</td>
+            <td>AGX</td>
+            <td>Transportation & Logistics Services</td>
+            <td data-sort="0.4699999988079071">0.47</td>
+            <td data-sort="190500000.0">190.50M</td>
+            <td data-sort="24251.999938488007">24,252</td>
+            <td data-sort="3.5864189640460267">3.59%</td>
+            <td>偏弱/盘整 (15/32)</td>
+            <td data-sort="20261127">2026-11-27</td><td data-sort="3">3天前</td><td data-sort="1.0752677834782465">1.08%</td>
+        </tr>
+        <tr>
+            <td>0304.KL</td>
+            <td>FPHB</td>
+            <td>Consumer Services</td>
+            <td data-sort="0.375">0.38</td>
+            <td data-sort="151200000.0">151.20M</td>
+            <td data-sort="1875.0">1,875</td>
+            <td data-sort="3.9186554038626724">3.92%</td>
+            <td>上升趋势 (18/28)</td>
+            <td data-sort="20261201">2026-12-01</td><td data-sort="1">1天前</td><td data-sort="1.3513500451867637">1.35%</td>
+        </tr>
+        <tr>
+            <td>0318.KL</td>
+            <td>ELRIDGE</td>
+            <td>Renewable Energy</td>
+            <td data-sort="1.090000033378601">1.09</td>
+            <td data-sort="1740000000.0">1.74B</td>
+            <td data-sort="1954697.0598578453">1.95M</td>
+            <td data-sort="12.289800749963568">12.29%</td>
+            <td>偏弱/盘整 (3/14)</td>
+            <td data-sort="20261118">2026-11-18</td><td data-sort="10">10天前</td><td data-sort="11.22449103716459">11.22%</td>
+        </tr>
+        <tr>
+            <td>0349.KL</td>
+            <td>SUMI</td>
+            <td>Chemicals</td>
+            <td data-sort="0.0949999988079071">0.09</td>
+            <td data-sort="144400000.0">144.40M</td>
+            <td data-sort="7837.499901652336">7,837</td>
+            <td data-sort="1.5950262947908147">1.60%</td>
+            <td>偏弱/盘整 (4/24)</td>
+            <td data-sort="20261123">2026-11-23</td><td data-sort="7">7天前</td><td data-sort="0.0">0.00%</td>
+        </tr>
+        <tr>
+            <td>0352.KL</td>
+            <td>WTEC</td>
+            <td>Industrial Services</td>
+            <td data-sort="0.125">0.12</td>
+            <td data-sort="62400000.0">62.40M</td>
+            <td data-sort="2937.5">2,938</td>
+            <td data-sort="0.0008166110699365303">0.00%</td>
+            <td>偏弱/盘整 (23/61)</td>
+            <td data-sort="20261124">2026-11-24</td><td data-sort="5">5天前</td><td data-sort="-3.8461503192516595">-3.85%</td>
+        </tr>
+        <tr>
+            <td>0365.KL</td>
+            <td>A1AKK</td>
+            <td>Food & Beverages</td>
+            <td data-sort="0.18000000715255737">0.18</td>
+            <td data-sort="130199999.99999999">130.20M</td>
+            <td data-sort="18.000000715255737">18</td>
+            <td data-sort="5.426269999585003">5.43%</td>
+            <td>上升趋势 (25/49)</td>
+            <td data-sort="20261123">2026-11-23</td><td data-sort="3">3天前</td><td data-sort="0.0">0.00%</td>
+        </tr>
+        <tr>
+            <td>0378.KL</td>
+            <td>FAMIERA</td>
+            <td>Agricultural Products</td>
+            <td data-sort="0.20999999344348907">0.21</td>
+            <td data-sort="94500000.0">94.50M</td>
+            <td data-sort="20.999999344348907">21</td>
+            <td data-sort="-2.4219564594550613">-2.42%</td>
+            <td>偏弱/盘整 (6/18)</td>
+            <td data-sort="20261120">2026-11-20</td><td data-sort="4">4天前</td><td data-sort="-6.6666671081825655">-6.67%</td>
+        </tr>
+        <tr>
+            <td>0389.KL</td>
+            <td>OGM</td>
+            <td>Industrial Services</td>
+            <td data-sort="0.17000000178813934">0.17</td>
+            <td data-sort="43400000.0">43.40M</td>
+            <td data-sort="9520.000100135803">9,520</td>
+            <td data-sort="5.055549321001599">5.06%</td>
+            <td>偏弱/盘整 (23/61)</td>
+            <td data-sort="20261130">2026-11-30</td><td data-sort="2">2天前</td><td data-sort="3.030300019967555">3.03%</td>
+        </tr>
+        <tr>
+            <td>0396.KL</td>
+            <td>ADNEX</td>
+            <td>Construction</td>
+            <td data-sort="0.46000000834465027">0.46</td>
+            <td data-sort="215000000.0">215.00M</td>
+            <td data-sort="716864.013004303">716,864</td>
+            <td data-sort="4.701235644899307">4.70%</td>
+            <td>偏弱/盘整 (21/75)</td>
+            <td data-sort="20261116">2026-11-16</td><td data-sort="10">10天前</td><td data-sort="3.3707900535517603">3.37%</td>
+        </tr>
+        <tr>
+            <td>1015.KL</td>
+            <td>AMBANK</td>
+            <td>Banking</td>
+            <td data-sort="6.880000114440918">6.88</td>
+            <td data-sort="22200000000.0">22.20B</td>
+            <td data-sort="16324864.27154541">16.32M</td>
+            <td data-sort="4.121237306879793">4.12%</td>
+            <td>上升趋势 (8/10)</td>
+            <td data-sort="20261125">2026-11-25</td><td data-sort="5">5天前</td><td data-sort="4.084719749967087">4.08%</td>
+        </tr>
+        <tr>
+            <td>2127.KL</td>
+            <td>COMFORT</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="0.1899999976158142">0.19</td>
+            <td data-sort="99100000.0">99.10M</td>
+            <td data-sort="70603.99911403656">70,604</td>
+            <td data-sort="0.630072977311723">0.63%</td>
+            <td>偏弱/盘整 (19/65)</td>
+            <td data-sort="20261127">2026-11-27</td><td data-sort="3">3天前</td><td data-sort="-2.5641002128344392">-2.56%</td>
+        </tr>
+        <tr>
+            <td>2143.KL</td>
+            <td>ECM</td>
+            <td>Other Financials</td>
+            <td data-sort="0.20999999344348907">0.21</td>
+            <td data-sort="101500000.0">101.50M</td>
+            <td data-sort="335.9999895095825">336</td>
+            <td data-sort="-1.4355763709090628">-1.44%</td>
+            <td>偏弱/盘整 (9/18)</td>
+            <td data-sort="20261118">2026-11-18</td><td data-sort="3">3天前</td><td data-sort="-2.3255860695907784">-2.33%</td>
+        </tr>
+        <tr>
+            <td>2305.KL</td>
+            <td>AYER</td>
+            <td>Property</td>
+            <td data-sort="7.800000190734863">7.80</td>
+            <td data-sort="542700000.0">542.70M</td>
+            <td data-sort="46800.00114440918">46,800</td>
+            <td data-sort="0.8108957804965541">0.81%</td>
+            <td>偏弱/盘整 (25/96)</td>
+            <td data-sort="20261112">2026-11-12</td><td data-sort="4">4天前</td><td data-sort="-2.499997615814209">-2.50%</td>
+        </tr>
+        <tr>
+            <td>2755.KL</td>
+            <td>FCW</td>
+            <td>Houshold Goods</td>
+            <td data-sort="1.7999999523162842">1.80</td>
+            <td data-sort="425000000.0">425.00M</td>
+            <td data-sort="14759.99960899353">14,760</td>
+            <td data-sort="2.9130232596023653">2.91%</td>
+            <td>偏弱/盘整 (9/41)</td>
+            <td data-sort="20261117">2026-11-17</td><td data-sort="7">7天前</td><td data-sort="0.0">0.00%</td>
+        </tr>
+        <tr>
+            <td>3018.KL</td>
+            <td>OLYMPIA</td>
+            <td>Travel, Leisure & Hospitality</td>
+            <td data-sort="0.054999999701976776">0.05</td>
+            <td data-sort="61400000.0">61.40M</td>
+            <td data-sort="5026.999972760677">5,027</td>
+            <td data-sort="-8.385720508367827">-8.39%</td>
+            <td>偏弱/盘整 (6/31)</td>
+            <td data-sort="20261130">2026-11-30</td><td data-sort="1">1天前</td><td data-sort="-15.384612739438744">-15.38%</td>
+        </tr>
+        <tr>
+            <td>4022.KL</td>
+            <td>MAXIM</td>
+            <td>Property</td>
+            <td data-sort="0.27000001072883606">0.27</td>
+            <td data-sort="187500000.0">187.50M</td>
+            <td data-sort="972.0000386238098">972</td>
+            <td data-sort="2.432791050016848">2.43%</td>
+            <td>偏弱/盘整 (25/96)</td>
+            <td data-sort="20261124">2026-11-24</td><td data-sort="1">1天前</td><td data-sort="-3.571425150243618">-3.57%</td>
+        </tr>
+        <tr>
+            <td>4081.KL</td>
+            <td>PMCORP</td>
+            <td>Travel, Leisure & Hospitality</td>
+            <td data-sort="0.04500000178813934">0.05</td>
+            <td data-sort="44200000.0">44.20M</td>
+            <td data-sort="10867.500431835651">10,868</td>
+            <td data-sort="-0.6754588661479122">-0.68%</td>
+            <td>偏弱/盘整 (6/31)</td>
+            <td data-sort="20261126">2026-11-26</td><td data-sort="2">2天前</td><td data-sort="-9.999997764825855">-10.00%</td>
+        </tr>
+        <tr>
+            <td>4286.KL</td>
+            <td>SEAL</td>
+            <td>Property</td>
+            <td data-sort="0.6800000071525574">0.68</td>
+            <td data-sort="281100000.0">281.10M</td>
+            <td data-sort="3400.000035762787">3,400</td>
+            <td data-sort="0.5833870079446324">0.58%</td>
+            <td>偏弱/盘整 (25/96)</td>
+            <td data-sort="20261126">2026-11-26</td><td data-sort="2">2天前</td><td data-sort="-1.449273985189887">-1.45%</td>
+        </tr>
+        <tr>
+            <td>4707.KL</td>
+            <td>NESTLE</td>
+            <td>Food & Beverages</td>
+            <td data-sort="97.16000366210938">97.16</td>
+            <td data-sort="21500000000.0">21.50B</td>
+            <td data-sort="5295220.199584961">5.30M</td>
+            <td data-sort="2.8278936131124555">2.83%</td>
+            <td>上升趋势 (25/49)</td>
+            <td data-sort="20261126">2026-11-26</td><td data-sort="4">4天前</td><td data-sort="1.631804615991259">1.63%</td>
+        </tr>
+        <tr>
+            <td>5006.KL</td>
+            <td>VARIA</td>
+            <td>Construction</td>
+            <td data-sort="0.800000011920929">0.80</td>
+            <td data-sort="346000000.0">346.00M</td>
+            <td data-sort="10400.000154972076">10,400</td>
+            <td data-sort="-1.2167936303991302">-1.22%</td>
+            <td>偏弱/盘整 (21/75)</td>
+            <td data-sort="20261201">2026-12-01</td><td data-sort="1">1天前</td><td data-sort="-2.439022085483674">-2.44%</td>
+        </tr>
+        <tr>
+            <td>5081.KL</td>
+            <td>EIG</td>
+            <td>Personal Goods</td>
+            <td data-sort="0.17000000178813934">0.17</td>
+            <td data-sort="46300000.0">46.30M</td>
+            <td data-sort="8177.000086009502">8,177</td>
+            <td data-sort="-8.200676188917846">-8.20%</td>
+            <td>偏弱/盘整 (1/23)</td>
+            <td data-sort="20261009">2026-10-09</td><td data-sort="9">9天前</td><td data-sort="-15.000000372529025">-15.00%</td>
+        </tr>
+        <tr>
+            <td>5099.KL</td>
+            <td>CAPITALA</td>
+            <td>Travel, Leisure & Hospitality</td>
+            <td data-sort="0.2150000035762787">0.22</td>
+            <td data-sort="1276600000.0">1.28B</td>
+            <td data-sort="818505.013614893">818,505</td>
+            <td data-sort="-6.50991156775786">-6.51%</td>
+            <td>偏弱/盘整 (6/31)</td>
+            <td data-sort="20261118">2026-11-18</td><td data-sort="10">10天前</td><td data-sort="-12.244898207432918">-12.24%</td>
+        </tr>
+        <tr>
+            <td>5102.KL</td>
+            <td>GCB</td>
+            <td>Food & Beverages</td>
+            <td data-sort="1.7100000381469727">1.71</td>
+            <td data-sort="3865500000.0">3.87B</td>
+            <td data-sort="10541808.235168457">10.54M</td>
+            <td data-sort="15.092927592824356">15.09%</td>
+            <td>上升趋势 (25/49)</td>
+            <td data-sort="20261119">2026-11-19</td><td data-sort="9">9天前</td><td data-sort="20.422541537093018">20.42%</td>
+        </tr>
+        <tr>
+            <td>5209.KL</td>
+            <td>GASMSIA</td>
+            <td>Gas, Water & Multi-Utilities</td>
+            <td data-sort="5.440000057220459">5.44</td>
+            <td data-sort="6317300000.0">6.32B</td>
+            <td data-sort="962880.0101280212">962,880</td>
+            <td data-sort="1.8114932639788277">1.81%</td>
+            <td>偏弱/盘整 (2/9)</td>
+            <td data-sort="20261119">2026-11-19</td><td data-sort="9">9天前</td><td data-sort="0.9276473464453823">0.93%</td>
+        </tr>
+        <tr>
+            <td>5231.KL</td>
+            <td>PBSB</td>
+            <td>Consumer Services</td>
+            <td data-sort="0.10499999672174454">0.10</td>
+            <td data-sort="73000000.0">73.00M</td>
+            <td data-sort="2267.999929189682">2,268</td>
+            <td data-sort="-1.0801099335472406">-1.08%</td>
+            <td>上升趋势 (18/28)</td>
+            <td data-sort="20261124">2026-11-24</td><td data-sort="2">2天前</td><td data-sort="-12.500000776102164">-12.50%</td>
+        </tr>
+        <tr>
+            <td>5313.KL</td>
+            <td>RADIUM</td>
+            <td>Property</td>
+            <td data-sort="0.5950000286102295">0.60</td>
+            <td data-sort="1942100000.0">1.94B</td>
+            <td data-sort="313981.5150976181">313,982</td>
+            <td data-sort="0.16812319285617316">0.17%</td>
+            <td>偏弱/盘整 (25/96)</td>
+            <td data-sort="20261119">2026-11-19</td><td data-sort="9">9天前</td><td data-sort="-0.8333325054910776">-0.83%</td>
+        </tr>
+        <tr>
+            <td>5330.KL</td>
+            <td>TMK</td>
+            <td>Chemicals</td>
+            <td data-sort="3.2200000286102295">3.22</td>
+            <td data-sort="3000000000.0">3.00B</td>
+            <td data-sort="756056.0067176819">756,056</td>
+            <td data-sort="5.269044304097288">5.27%</td>
+            <td>偏弱/盘整 (4/24)</td>
+            <td data-sort="20261124">2026-11-24</td><td data-sort="6">6天前</td><td data-sort="4.545458064028705">4.55%</td>
+        </tr>
+        <tr>
+            <td>5352.KL</td>
+            <td>MTTSL</td>
+            <td>Transportation & Logistics Services</td>
+            <td data-sort="1.3300000429153442">1.33</td>
+            <td data-sort="2825000000.0">2.83B</td>
+            <td data-sort="3481807.1123480797">3.48M</td>
+            <td data-sort="3.75902836721584">3.76%</td>
+            <td>偏弱/盘整 (15/32)</td>
+            <td data-sort="20261125">2026-11-25</td><td data-sort="5">5天前</td><td data-sort="1.5267252678933152">1.53%</td>
+        </tr>
+        <tr>
+            <td>5843.KL</td>
+            <td>KPS</td>
+            <td>Diversified Industrials</td>
+            <td data-sort="0.6100000143051147">0.61</td>
+            <td data-sort="290200000.0">290.20M</td>
+            <td data-sort="59597.00139760971">59,597</td>
+            <td data-sort="1.517080482591461">1.52%</td>
+            <td>偏弱/盘整 (2/9)</td>
+            <td data-sort="20261123">2026-11-23</td><td data-sort="7">7天前</td><td data-sort="-3.174600171093715">-3.17%</td>
+        </tr>
+        <tr>
+            <td>5878.KL</td>
+            <td>KPJ</td>
+            <td>Health Care Providers</td>
+            <td data-sort="2.299999952316284">2.30</td>
+            <td data-sort="11500000000.0">11.50B</td>
+            <td data-sort="6862279.8577308655">6.86M</td>
+            <td data-sort="-7.513042817256617">-7.51%</td>
+            <td>偏弱/盘整 (4/12)</td>
+            <td data-sort="20261118">2026-11-18</td><td data-sort="10">10天前</td><td data-sort="-14.81481808530281">-14.81%</td>
+        </tr>
+        <tr>
+            <td>6076.KL</td>
+            <td>ENCORP</td>
+            <td>Property</td>
+            <td data-sort="0.2150000035762787">0.22</td>
+            <td data-sort="45900000.0">45.90M</td>
+            <td data-sort="17952.50029861927">17,953</td>
+            <td data-sort="18.10794847524072">18.11%</td>
+            <td>偏弱/盘整 (25/96)</td>
+            <td data-sort="20261124">2026-11-24</td><td data-sort="6">6天前</td><td data-sort="19.444441684970258">19.44%</td>
+        </tr>
+        <tr>
+            <td>6203.KL</td>
+            <td>KHEESAN</td>
+            <td>Food & Beverages</td>
+            <td data-sort="0.0949999988079071">0.09</td>
+            <td data-sort="104300000.0">104.30M</td>
+            <td data-sort="18.99999976158142">19</td>
+            <td data-sort="-8.066394730659008">-8.07%</td>
+            <td>上升趋势 (25/49)</td>
+            <td data-sort="20261127">2026-11-27</td><td data-sort="3">3天前</td><td data-sort="-13.636364252114102">-13.64%</td>
+        </tr>
+        <tr>
+            <td>7043.KL</td>
+            <td>XIN</td>
+            <td>Building Materials</td>
+            <td data-sort="0.2199999988079071">0.22</td>
+            <td data-sort="108200000.0">108.20M</td>
+            <td data-sort="160599.9991297722">160,600</td>
+            <td data-sort="3.7669632441827945">3.77%</td>
+            <td>偏弱/盘整 (12/31)</td>
+            <td data-sort="20261127">2026-11-27</td><td data-sort="2">2天前</td><td data-sort="0.0">0.00%</td>
+        </tr>
+        <tr>
+            <td>7053.KL</td>
+            <td>SEEHUP</td>
+            <td>Transportation & Logistics Services</td>
+            <td data-sort="0.6100000143051147">0.61</td>
+            <td data-sort="51900000.0">51.90M</td>
+            <td data-sort="2562.000060081482">2,562</td>
+            <td data-sort="-7.4987321306828045">-7.50%</td>
+            <td>偏弱/盘整 (15/32)</td>
+            <td data-sort="20261002">2026-10-02</td><td data-sort="7">7天前</td><td data-sort="-10.294116486933829">-10.29%</td>
+        </tr>
+        <tr>
+            <td>7054.KL</td>
+            <td>AASIA</td>
+            <td>Plantation</td>
+            <td data-sort="0.10999999940395355">0.11</td>
+            <td data-sort="69200000.0">69.20M</td>
+            <td data-sort="10944.999940693378">10,945</td>
+            <td data-sort="-3.4288192082619737">-3.43%</td>
+            <td>偏弱/盘整 (18/40)</td>
+            <td data-sort="20261111">2026-11-11</td><td data-sort="8">8天前</td><td data-sort="-8.333331781129008">-8.33%</td>
+        </tr>
+        <tr>
+            <td>7117.KL</td>
+            <td>CJCEN</td>
+            <td>Transportation & Logistics Services</td>
+            <td data-sort="0.16500000655651093">0.17</td>
+            <td data-sort="98000000.0">98.00M</td>
+            <td data-sort="2178.000086545944">2,178</td>
+            <td data-sort="0.5744814434934625">0.57%</td>
+            <td>偏弱/盘整 (15/32)</td>
+            <td data-sort="20261120">2026-11-20</td><td data-sort="5">5天前</td><td data-sort="-13.157890196322017">-13.16%</td>
+        </tr>
+        <tr>
+            <td>7146.KL</td>
+            <td>AEM</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="0.04500000178813934">0.05</td>
+            <td data-sort="9700000.0">9.70M</td>
+            <td data-sort="22500.00089406967">22,500</td>
+            <td data-sort="-1.7450392810603208">-1.75%</td>
+            <td>偏弱/盘整 (19/65)</td>
+            <td data-sort="20261126">2026-11-26</td><td data-sort="4">4天前</td><td data-sort="-9.999997764825855">-10.00%</td>
+        </tr>
+        <tr>
+            <td>7173.KL</td>
+            <td>TOYOVEN</td>
+            <td>Chemicals</td>
+            <td data-sort="0.24500000476837158">0.25</td>
+            <td data-sort="33200000.000000004">33.20M</td>
+            <td data-sort="89376.00173950195">89,376</td>
+            <td data-sort="0.42788464175956614">0.43%</td>
+            <td>偏弱/盘整 (4/24)</td>
+            <td data-sort="20261126">2026-11-26</td><td data-sort="4">4天前</td><td data-sort="-1.9999980926513672">-2.00%</td>
+        </tr>
+        <tr>
+            <td>7176.KL</td>
+            <td>TPC</td>
+            <td>Agricultural Products</td>
+            <td data-sort="0.2800000011920929">0.28</td>
+            <td data-sort="83200000.0">83.20M</td>
+            <td data-sort="280.0000011920929">280</td>
+            <td data-sort="5.418448509679533">5.42%</td>
+            <td>偏弱/盘整 (6/18)</td>
+            <td data-sort="20261016">2026-10-16</td><td data-sort="8">8天前</td><td data-sort="1.8181800448205245">1.82%</td>
+        </tr>
+        <tr>
+            <td>7197.KL</td>
+            <td>GESHEN</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="1.25">1.25</td>
+            <td data-sort="533200000.00000006">533.20M</td>
+            <td data-sort="803625.0">803,625</td>
+            <td data-sort="-1.4183215610780568">-1.42%</td>
+            <td>偏弱/盘整 (19/65)</td>
+            <td data-sort="20261130">2026-11-30</td><td data-sort="2">2天前</td><td data-sort="-3.1007723283626447">-3.10%</td>
+        </tr>
+        <tr>
+            <td>7211.KL</td>
+            <td>TAFI</td>
+            <td>Houshold Goods</td>
+            <td data-sort="0.6499999761581421">0.65</td>
+            <td data-sort="263700000.0">263.70M</td>
+            <td data-sort="17029.999375343323">17,030</td>
+            <td data-sort="-1.3251180379956684">-1.33%</td>
+            <td>偏弱/盘整 (9/41)</td>
+            <td data-sort="20261118">2026-11-18</td><td data-sort="9">9天前</td><td data-sort="-5.797104579113893">-5.80%</td>
+        </tr>
+        <tr>
+            <td>7237.KL</td>
+            <td>PWROOT</td>
+            <td>Food & Beverages</td>
+            <td data-sort="1.2200000286102295">1.22</td>
+            <td data-sort="484000000.0">484.00M</td>
+            <td data-sort="13786.000323295593">13,786</td>
+            <td data-sort="4.895168938215348">4.90%</td>
+            <td>上升趋势 (25/49)</td>
+            <td data-sort="20261127">2026-11-27</td><td data-sort="3">3天前</td><td data-sort="3.3898375288438505">3.39%</td>
+        </tr>
+        <tr>
+            <td>7439.KL</td>
+            <td>TECGUAN</td>
+            <td>Agricultural Products</td>
+            <td data-sort="1.7999999523162842">1.80</td>
+            <td data-sort="77000000.0">77.00M</td>
+            <td data-sort="21779.99942302704">21,780</td>
+            <td data-sort="-4.225346280314057">-4.23%</td>
+            <td>偏弱/盘整 (6/18)</td>
+            <td data-sort="20261105">2026-11-05</td><td data-sort="6">6天前</td><td data-sort="-5.759163153269259">-5.76%</td>
+        </tr>
+        <tr>
+            <td>7986.KL</td>
+            <td>CNASIA</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="0.07500000298023224">0.08</td>
+            <td data-sort="20200000.0">20.20M</td>
+            <td data-sort="232.50000923871994">233</td>
+            <td data-sort="-6.349213747880265">-6.35%</td>
+            <td>偏弱/盘整 (19/65)</td>
+            <td data-sort="20261125">2026-11-25</td><td data-sort="3">3天前</td><td data-sort="-11.764703304297399">-11.76%</td>
+        </tr>
+        <tr>
+            <td>8435.KL</td>
+            <td>CEPCO</td>
+            <td>Building Materials</td>
+            <td data-sort="4.489999771118164">4.49</td>
+            <td data-sort="298500000.0">298.50M</td>
+            <td data-sort="6734.999656677246">6,735</td>
+            <td data-sort="3.2915043364803656">3.29%</td>
+            <td>偏弱/盘整 (12/31)</td>
+            <td data-sort="20261130">2026-11-30</td><td data-sort="2">2天前</td><td data-sort="-0.22222730848524305">-0.22%</td>
+        </tr>
+        <tr>
+            <td>8486.KL</td>
+            <td>LIONPSIM</td>
+            <td>Industrial Services</td>
+            <td data-sort="0.25">0.25</td>
+            <td data-sort="64800000.0">64.80M</td>
+            <td data-sort="550.0">550</td>
+            <td data-sort="-10.056152338291799">-10.06%</td>
+            <td>偏弱/盘整 (23/61)</td>
+            <td data-sort="20261116">2026-11-16</td><td data-sort="4">4天前</td><td data-sort="-12.280700653653822">-12.28%</td>
+        </tr>
+        <tr>
+            <td>9016.KL</td>
+            <td>EKSONS</td>
+            <td>Wood & Wood Products</td>
+            <td data-sort="0.5099999904632568">0.51</td>
+            <td data-sort="64900000.00000001">64.90M</td>
+            <td data-sort="9179.999828338623">9,180</td>
+            <td data-sort="2.7158340472129012">2.72%</td>
+            <td>偏弱/盘整 (5/16)</td>
+            <td data-sort="20261130">2026-11-30</td><td data-sort="1">1天前</td><td data-sort="0.0">0.00%</td>
+        </tr>
+        <tr>
+            <td>9423.KL</td>
+            <td>CWG</td>
+            <td>Consumer Services</td>
+            <td data-sort="0.13500000536441803">0.14</td>
+            <td data-sort="36700000.0">36.70M</td>
+            <td data-sort="2700.0001072883606">2,700</td>
+            <td data-sort="-4.633827282365816">-4.63%</td>
+            <td>上升趋势 (18/28)</td>
+            <td data-sort="20261112">2026-11-12</td><td data-sort="9">9天前</td><td data-sort="-15.6249947613104">-15.62%</td>
+        </tr>
+        <tr>
+            <td>9695.KL</td>
+            <td>PLS</td>
+            <td>Plantation</td>
+            <td data-sort="0.23499999940395355">0.23</td>
+            <td data-sort="94500000.0">94.50M</td>
+            <td data-sort="18752.999952435493">18,753</td>
+            <td data-sort="9.158800154196948">9.16%</td>
+            <td>偏弱/盘整 (18/40)</td>
+            <td data-sort="20261127">2026-11-27</td><td data-sort="3">3天前</td><td data-sort="4.444446946367871">4.44%</td>
+        </tr>
+        <tr>
+            <td>9717.KL</td>
+            <td>SYCAL</td>
+            <td>Construction</td>
+            <td data-sort="0.16500000655651093">0.17</td>
+            <td data-sort="68700000.0">68.70M</td>
+            <td data-sort="2227.5000885128975">2,228</td>
+            <td data-sort="-2.975055520388353">-2.98%</td>
+            <td>偏弱/盘整 (21/75)</td>
+            <td data-sort="20261118">2026-11-18</td><td data-sort="4">4天前</td><td data-sort="-8.333333333333332">-8.33%</td>
+        </tr>
+    </table>
+</body>
+</html>
