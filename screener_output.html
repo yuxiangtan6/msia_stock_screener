@@ -43,13 +43,13 @@ function sortTable(tableId, colIndex, isNumeric) {
 </head>
 <body>
     <h1>马股每日趋势筛选清单</h1>
-    <p class="timestamp">更新时间: 2026-12-23 16:56</p>
+    <p class="timestamp">更新时间: 2026-12-24 16:50</p>
 
     <div style="background:#f0f0f0; border-left: 6px solid #cc0000; padding: 15px 20px; margin: 20px 0; font-size: 16px;">
-        <strong>📊 今日大盘宽度：</strong>9.1% (95/1039 只股票站上EMA30) — 大盘偏弱，建议保守，减少新仓位
+        <strong>📊 今日大盘宽度：</strong>7.3% (76/1039 只股票站上EMA30) — 大盘偏弱，建议保守，减少新仓位
     </div>
 
-    <h2>🟢 今日触发信号（Entry Signal）— 7 只</h2>
+    <h2>🟢 今日触发信号（Entry Signal）— 5 只</h2>
     <table id="table1">
         <tr><th onclick="sortTable('table1',0,false)">代码 ⇅</th><th onclick="sortTable('table1',1,false)">公司名称 ⇅</th><th onclick="sortTable('table1',2,false)">行业 ⇅</th><th onclick="sortTable('table1',3,true)">价格 (RM) ⇅</th><th onclick="sortTable('table1',4,true)">市值 (RM) ⇅</th><th onclick="sortTable('table1',5,true)">当日成交额 (RM) ⇅</th><th onclick="sortTable('table1',6,true)">距离EMA30% ⇅</th><th onclick="sortTable('table1',7,false)">行业趋势 ⇅</th></tr>
         
@@ -61,18 +61,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="61900000.0">61.90M</td>
             <td data-sort="23.000000417232513">23</td>
             <td data-sort="1.5949543200959593">1.59%</td>
-            <td>偏弱/盘整 (4/18)</td>
-            
-        </tr>
-        <tr>
-            <td>0299.KL</td>
-            <td>AGX</td>
-            <td>Transportation & Logistics Services</td>
-            <td data-sort="0.48500001430511475">0.49</td>
-            <td data-sort="190500000.0">190.50M</td>
-            <td data-sort="46802.50138044357">46,803</td>
-            <td data-sort="4.919480121468957">4.92%</td>
-            <td>偏弱/盘整 (7/32)</td>
+            <td>偏弱/盘整 (2/18)</td>
             
         </tr>
         <tr>
@@ -83,7 +72,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="52700000.0">52.70M</td>
             <td data-sort="13518.000537157059">13,518</td>
             <td data-sort="6.553578421469211">6.55%</td>
-            <td>偏弱/盘整 (2/12)</td>
+            <td>偏弱/盘整 (1/12)</td>
             
         </tr>
         <tr>
@@ -94,29 +83,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="69500000.0">69.50M</td>
             <td data-sort="2160.0000858306885">2,160</td>
             <td data-sort="4.249827148580757">4.25%</td>
-            <td>偏弱/盘整 (4/61)</td>
-            
-        </tr>
-        <tr>
-            <td>7157.KL</td>
-            <td>CYL</td>
-            <td>Packaging Materials</td>
-            <td data-sort="0.33000001311302185">0.33</td>
-            <td data-sort="28500000.0">28.50M</td>
-            <td data-sort="132.00000524520874">132</td>
-            <td data-sort="7.885758106271607">7.89%</td>
-            <td>偏弱/盘整 (3/20)</td>
-            
-        </tr>
-        <tr>
-            <td>7211.KL</td>
-            <td>TAFI</td>
-            <td>Houshold Goods</td>
-            <td data-sort="0.6800000071525574">0.68</td>
-            <td data-sort="263700000.0">263.70M</td>
-            <td data-sort="47668.00050139427">47,668</td>
-            <td data-sort="2.1130472634790247">2.11%</td>
-            <td>偏弱/盘整 (4/41)</td>
+            <td>偏弱/盘整 (3/61)</td>
             
         </tr>
         <tr>
@@ -126,16 +93,38 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="0.23499999940395355">0.23</td>
             <td data-sort="94500000.0">94.50M</td>
             <td data-sort="9329.499976336956">9,329</td>
-            <td data-sort="5.532433636654221">5.53%</td>
-            <td>偏弱/盘整 (5/40)</td>
+            <td data-sort="5.532442364194709">5.53%</td>
+            <td>偏弱/盘整 (4/40)</td>
+            
+        </tr>
+        <tr>
+            <td>9717.KL</td>
+            <td>SYCAL</td>
+            <td>Construction</td>
+            <td data-sort="0.18000000715255737">0.18</td>
+            <td data-sort="68700000.0">68.70M</td>
+            <td data-sort="108.00000429153442">108</td>
+            <td data-sort="5.798465688803981">5.80%</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
     </table>
 
-    <h2>🟡 等待突破中（阶段2：回踩支撑）— 159 只</h2>
+    <h2>🟡 等待突破中（阶段2：回踩支撑）— 167 只</h2>
     <table id="table2">
         <tr><th onclick="sortTable('table2',0,false)">代码 ⇅</th><th onclick="sortTable('table2',1,false)">公司名称 ⇅</th><th onclick="sortTable('table2',2,false)">行业 ⇅</th><th onclick="sortTable('table2',3,true)">价格 (RM) ⇅</th><th onclick="sortTable('table2',4,true)">市值 (RM) ⇅</th><th onclick="sortTable('table2',5,true)">当日成交额 (RM) ⇅</th><th onclick="sortTable('table2',6,true)">距离EMA30% ⇅</th><th onclick="sortTable('table2',7,false)">行业趋势 ⇅</th></tr>
         
+        <tr>
+            <td>0006.KL</td>
+            <td>PINEAPP</td>
+            <td>Digital Services</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="41700000.0">41.70M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/27)</td>
+            
+        </tr>
         <tr>
             <td>0012.KL</td>
             <td>3A</td>
@@ -144,17 +133,28 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="373900000.0">373.90M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td>偏弱/盘整 (4/49)</td>
+            
+        </tr>
+        <tr>
+            <td>0022.KL</td>
+            <td>PARLO</td>
+            <td>Travel, Leisure & Hospitality</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="24000000.0">24.00M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/31)</td>
             
         </tr>
         <tr>
             <td>0066.KL</td>
             <td>VSOLAR</td>
             <td>Software</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.03500000014901161">0.04</td>
             <td data-sort="17400000.0">17.40M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
+            <td data-sort="350.0000014901161">350</td>
+            <td data-sort="-8.712318450598207">-8.71%</td>
             <td>偏弱/盘整 (2/30)</td>
             
         </tr>
@@ -177,7 +177,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="24000000.0">24.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
@@ -199,7 +199,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="15100000.0">15.10M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
@@ -214,6 +214,17 @@ function sortTable(tableId, colIndex, isNumeric) {
             
         </tr>
         <tr>
+            <td>0086.KL</td>
+            <td>YGL</td>
+            <td>Software</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="26000000.0">26.00M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/30)</td>
+            
+        </tr>
+        <tr>
             <td>0092.KL</td>
             <td>MTOUCHE</td>
             <td>Telecommunications Service Providers</td>
@@ -221,7 +232,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="18500000.0">18.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/13)</td>
+            <td>偏弱/盘整 (0/13)</td>
             
         </tr>
         <tr>
@@ -232,7 +243,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="36400000.0">36.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/27)</td>
+            <td>偏弱/盘整 (0/27)</td>
+            
+        </tr>
+        <tr>
+            <td>0104.KL</td>
+            <td>GENETEC</td>
+            <td>Technology Equipment</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="245300000.0">245.30M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/33)</td>
             
         </tr>
         <tr>
@@ -243,7 +265,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="99900000.0">99.90M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/19)</td>
+            <td>偏弱/盘整 (0/19)</td>
             
         </tr>
         <tr>
@@ -254,18 +276,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="72400000.0">72.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/27)</td>
+            <td>偏弱/盘整 (0/27)</td>
             
         </tr>
         <tr>
             <td>0149.KL</td>
             <td>FIBON</td>
             <td>Industrial Materials, Components & Equipment</td>
-            <td data-sort="0.5400000214576721">0.54</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="45600000.0">45.60M</td>
-            <td data-sort="1998.0000793933868">1,998</td>
-            <td data-sort="-1.2411812676326799">-1.24%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
@@ -291,6 +313,17 @@ function sortTable(tableId, colIndex, isNumeric) {
             
         </tr>
         <tr>
+            <td>0177.KL</td>
+            <td>MIDTOWN</td>
+            <td>Industrial Engineering</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="18100000.0">18.10M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/16)</td>
+            
+        </tr>
+        <tr>
             <td>0188.KL</td>
             <td>HLT</td>
             <td>Industrial Materials, Components & Equipment</td>
@@ -298,7 +331,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="25100000.0">25.10M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
@@ -309,7 +342,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="179200000.0">179.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/40)</td>
+            <td>偏弱/盘整 (4/40)</td>
             
         </tr>
         <tr>
@@ -320,7 +353,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="458800000.0">458.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
@@ -331,7 +364,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="52300000.0">52.30M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/41)</td>
+            <td>偏弱/盘整 (1/41)</td>
             
         </tr>
         <tr>
@@ -342,7 +375,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="438300000.0">438.30M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -353,7 +386,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="237200000.0">237.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -364,18 +397,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="95100000.0">95.10M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/47)</td>
+            <td>偏弱/盘整 (7/47)</td>
             
         </tr>
         <tr>
             <td>0211.KL</td>
             <td>TASHIN</td>
             <td>Metals</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.18000000715255737">0.18</td>
             <td data-sort="64599999.99999999">64.60M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/47)</td>
+            <td data-sort="5040.000200271606">5,040</td>
+            <td data-sort="-2.796868289849151">-2.80%</td>
+            <td>偏弱/盘整 (7/47)</td>
             
         </tr>
         <tr>
@@ -386,18 +419,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="103200000.0">103.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (0/26)</td>
+            <td>偏弱/盘整 (1/26)</td>
             
         </tr>
         <tr>
-            <td>0228.KL</td>
-            <td>HPPHB</td>
-            <td>Packaging Materials</td>
+            <td>0237.KL</td>
+            <td>HAILY</td>
+            <td>Construction</td>
             <td data-sort="nan">nan</td>
-            <td data-sort="116600000.0">116.60M</td>
+            <td data-sort="74000000.0">74.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/20)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -408,18 +441,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="101200000.0">101.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
             <td>0260.KL</td>
             <td>PTRB</td>
             <td>Food & Beverages</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.23999999463558197">0.24</td>
             <td data-sort="133800000.00000001">133.80M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td data-sort="20399.999544024467">20,400</td>
+            <td data-sort="-1.7263405193066657">-1.73%</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -441,7 +474,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="112800000.0">112.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/20)</td>
+            <td>偏弱/盘整 (2/20)</td>
             
         </tr>
         <tr>
@@ -452,7 +485,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="3872000000.0">3.87B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (9/65)</td>
+            
+        </tr>
+        <tr>
+            <td>0279.KL</td>
+            <td>SYNERGY</td>
+            <td>Houshold Goods</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="87500000.0">87.50M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/41)</td>
             
         </tr>
         <tr>
@@ -463,18 +507,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="56000000.0">56.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/28)</td>
-            
-        </tr>
-        <tr>
-            <td>0287.KL</td>
-            <td>SSF</td>
-            <td>Retailers</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="288000000.0">288.00M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (2/24)</td>
+            <td>偏弱/盘整 (2/28)</td>
             
         </tr>
         <tr>
@@ -485,18 +518,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="57600000.0">57.60M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
-            
-        </tr>
-        <tr>
-            <td>0291.KL</td>
-            <td>CHB</td>
-            <td>Industrial Services</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="840100000.0">840.10M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/61)</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
@@ -507,7 +529,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="989400000.0">989.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (9/65)</td>
+            
+        </tr>
+        <tr>
+            <td>0299.KL</td>
+            <td>AGX</td>
+            <td>Transportation & Logistics Services</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="190500000.0">190.50M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (3/32)</td>
             
         </tr>
         <tr>
@@ -518,7 +551,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="151200000.0">151.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/28)</td>
+            <td>偏弱/盘整 (2/28)</td>
+            
+        </tr>
+        <tr>
+            <td>0305.KL</td>
+            <td>SINKUNG</td>
+            <td>Transportation & Logistics Services</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="102000000.0">102.00M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (3/32)</td>
             
         </tr>
         <tr>
@@ -529,7 +573,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="148700000.0">148.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/47)</td>
+            <td>偏弱/盘整 (7/47)</td>
             
         </tr>
         <tr>
@@ -540,7 +584,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="132000000.0">132.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/61)</td>
+            <td>偏弱/盘整 (3/61)</td>
             
         </tr>
         <tr>
@@ -551,7 +595,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="62400000.0">62.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/61)</td>
+            <td>偏弱/盘整 (3/61)</td>
             
         </tr>
         <tr>
@@ -562,7 +606,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="422800000.0">422.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
+            
+        </tr>
+        <tr>
+            <td>0365.KL</td>
+            <td>A1AKK</td>
+            <td>Food & Beverages</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="130199999.99999999">130.20M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -573,18 +628,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="693000000.0">693.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/61)</td>
+            <td>偏弱/盘整 (3/61)</td>
             
         </tr>
         <tr>
             <td>0378.KL</td>
             <td>FAMIERA</td>
             <td>Agricultural Products</td>
-            <td data-sort="0.2150000035762787">0.22</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="94500000.0">94.50M</td>
-            <td data-sort="2150.000035762787">2,150</td>
-            <td data-sort="-0.9317974885674426">-0.93%</td>
-            <td>偏弱/盘整 (4/18)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/18)</td>
             
         </tr>
         <tr>
@@ -595,7 +650,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="267200000.0">267.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/31)</td>
+            <td>偏弱/盘整 (2/31)</td>
             
         </tr>
         <tr>
@@ -617,7 +672,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="43400000.0">43.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/61)</td>
+            <td>偏弱/盘整 (3/61)</td>
             
         </tr>
         <tr>
@@ -628,7 +683,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="215000000.0">215.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -639,7 +694,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="110400000.0">110.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (0/26)</td>
+            <td>偏弱/盘整 (1/26)</td>
             
         </tr>
         <tr>
@@ -650,40 +705,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="72500000.0">72.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            
-        </tr>
-        <tr>
-            <td>0461.KL</td>
-            <td>RT</td>
-            <td>Food & Beverages</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="45800000.0">45.80M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            
-        </tr>
-        <tr>
-            <td>0462.KL</td>
-            <td>LIFTECH</td>
-            <td>Industrial Materials, Components & Equipment</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="66099999.99999999">66.10M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
-            
-        </tr>
-        <tr>
-            <td>1643.KL</td>
-            <td>LANDMRK</td>
-            <td>Travel, Leisure & Hospitality</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="47000000.0">47.00M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/31)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -694,7 +716,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="99100000.0">99.10M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
@@ -705,18 +727,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="542700000.0">542.70M</td>
             <td data-sort="10779.999732971191">10,780</td>
             <td data-sort="-0.36929037913379453">-0.37%</td>
-            <td>偏弱/盘整 (8/96)</td>
-            
-        </tr>
-        <tr>
-            <td>2852.KL</td>
-            <td>CMSB</td>
-            <td>Building Materials</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="1097300000.0">1.10B</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (6/31)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -727,7 +738,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="61400000.0">61.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/31)</td>
+            <td>偏弱/盘整 (2/31)</td>
             
         </tr>
         <tr>
@@ -738,7 +749,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="4380400000.0">4.38B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -749,7 +760,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="8612000000.0">8.61B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -760,7 +771,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="250900000.0">250.90M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -771,7 +782,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="35000000000.0">35.00B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (7/32)</td>
+            <td>偏弱/盘整 (3/32)</td>
             
         </tr>
         <tr>
@@ -782,7 +793,40 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="187500000.0">187.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
+            
+        </tr>
+        <tr>
+            <td>4359.KL</td>
+            <td>TURIYA</td>
+            <td>Semiconductors</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="43500000.0">43.50M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/19)</td>
+            
+        </tr>
+        <tr>
+            <td>4375.KL</td>
+            <td>SMI</td>
+            <td>Property</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="45100000.0">45.10M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (12/96)</td>
+            
+        </tr>
+        <tr>
+            <td>4383.KL</td>
+            <td>JTIASA</td>
+            <td>Plantation</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="1012700000.0">1.01B</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/40)</td>
             
         </tr>
         <tr>
@@ -793,7 +837,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="50600000.0">50.60M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -804,7 +848,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="21500000000.0">21.50B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -815,7 +859,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="119200000.0">119.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -826,7 +870,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="346000000.0">346.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -837,7 +881,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="98300000.0">98.30M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (6/31)</td>
+            <td>偏弱/盘整 (7/31)</td>
             
         </tr>
         <tr>
@@ -848,7 +892,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="5971600000.0">5.97B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -859,7 +903,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="149000000.0">149.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -870,7 +914,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="79200000.0">79.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -881,7 +925,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="99100000.0">99.10M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -892,7 +936,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="436900000.0">436.90M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/47)</td>
+            <td>偏弱/盘整 (7/47)</td>
             
         </tr>
         <tr>
@@ -903,18 +947,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="434200000.0">434.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
-            <td>5081.KL</td>
-            <td>EIG</td>
-            <td>Personal Goods</td>
+            <td>5094.KL</td>
+            <td>CSCSTEL</td>
+            <td>Metals</td>
             <td data-sort="nan">nan</td>
-            <td data-sort="46300000.0">46.30M</td>
+            <td data-sort="475000000.0">475.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/24)</td>
+            <td>偏弱/盘整 (7/47)</td>
             
         </tr>
         <tr>
@@ -925,7 +969,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="3865500000.0">3.87B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -936,7 +980,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="104700000.0">104.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (0/26)</td>
+            <td>偏弱/盘整 (1/26)</td>
             
         </tr>
         <tr>
@@ -947,7 +991,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="60000000.0">60.00M</td>
             <td data-sort="5580.000042915344">5,580</td>
             <td data-sort="-4.118171115831725">-4.12%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -958,29 +1002,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="647000000.0">647.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (0/26)</td>
+            <td>偏弱/盘整 (1/26)</td>
             
         </tr>
         <tr>
-            <td>5161.KL</td>
-            <td>JCY</td>
-            <td>Technology Equipment</td>
+            <td>5178.KL</td>
+            <td>INGENIEU</td>
+            <td>Metals</td>
             <td data-sort="nan">nan</td>
-            <td data-sort="1102600000.0">1.10B</td>
+            <td data-sort="45500000.0">45.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (0/33)</td>
-            
-        </tr>
-        <tr>
-            <td>5165.KL</td>
-            <td>DFCITY</td>
-            <td>Building Materials</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="41200000.0">41.20M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (6/31)</td>
+            <td>偏弱/盘整 (7/47)</td>
             
         </tr>
         <tr>
@@ -991,7 +1024,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="240400000.0">240.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -1013,7 +1046,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="471000000.0">471.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -1024,7 +1057,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="64500000.0">64.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -1046,29 +1079,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="1039400000.0000001">1.04B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/27)</td>
-            
-        </tr>
-        <tr>
-            <td>5220.KL</td>
-            <td>GLOTEC</td>
-            <td>Industrial Materials, Components & Equipment</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="254300000.0">254.30M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (0/27)</td>
             
         </tr>
         <tr>
             <td>5231.KL</td>
             <td>PBSB</td>
             <td>Consumer Services</td>
-            <td data-sort="0.10499999672174454">0.10</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="73000000.0">73.00M</td>
-            <td data-sort="11864.999629557133">11,865</td>
-            <td data-sort="-2.8573038002150235">-2.86%</td>
-            <td>偏弱/盘整 (3/28)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/28)</td>
             
         </tr>
         <tr>
@@ -1079,7 +1101,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="2177300000.0">2.18B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -1090,7 +1112,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="2218200000.0">2.22B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/31)</td>
+            <td>偏弱/盘整 (2/31)</td>
+            
+        </tr>
+        <tr>
+            <td>5252.KL</td>
+            <td>SASBADI</td>
+            <td>Media</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="63200000.0">63.20M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/12)</td>
             
         </tr>
         <tr>
@@ -1112,7 +1145,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="1470500000.0">1.47B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/27)</td>
+            <td>偏弱/盘整 (0/27)</td>
+            
+        </tr>
+        <tr>
+            <td>5303.KL</td>
+            <td>SWIFT</td>
+            <td>Transportation & Logistics Services</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="343900000.0">343.90M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (3/32)</td>
             
         </tr>
         <tr>
@@ -1124,28 +1168,6 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
             <td>偏弱/盘整 (2/24)</td>
-            
-        </tr>
-        <tr>
-            <td>5306.KL</td>
-            <td>FFB</td>
-            <td>Food & Beverages</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="3751600000.0">3.75B</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            
-        </tr>
-        <tr>
-            <td>5308.KL</td>
-            <td>SENFONG</td>
-            <td>Industrial Services</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="505200000.0">505.20M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/61)</td>
             
         </tr>
         <tr>
@@ -1167,7 +1189,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="780700000.0">780.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -1193,17 +1215,6 @@ function sortTable(tableId, colIndex, isNumeric) {
             
         </tr>
         <tr>
-            <td>5346.KL</td>
-            <td>HOCKSOON</td>
-            <td>Agricultural Products</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="145000000.0">145.00M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/18)</td>
-            
-        </tr>
-        <tr>
             <td>5348.KL</td>
             <td>ORKIM</td>
             <td>Transportation & Logistics Services</td>
@@ -1211,7 +1222,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="790000000.0">790.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (7/32)</td>
+            <td>偏弱/盘整 (3/32)</td>
             
         </tr>
         <tr>
@@ -1222,7 +1233,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="984500000.0">984.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -1233,18 +1244,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="2825000000.0">2.83B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (7/32)</td>
+            <td>偏弱/盘整 (3/32)</td>
             
         </tr>
         <tr>
             <td>5568.KL</td>
             <td>APB</td>
             <td>Industrial Engineering</td>
-            <td data-sort="0.1599999964237213">0.16</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="21200000.0">21.20M</td>
-            <td data-sort="18975.999575853348">18,976</td>
-            <td data-sort="6.250043324212406">6.25%</td>
-            <td>偏弱/盘整 (4/16)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/16)</td>
             
         </tr>
         <tr>
@@ -1255,7 +1266,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="4706000000.0">4.71B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -1267,6 +1278,17 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
             <td>偏弱/盘整 (0/14)</td>
+            
+        </tr>
+        <tr>
+            <td>5649.KL</td>
+            <td>GPHAROS</td>
+            <td>Wood & Wood Products</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="28200000.0">28.20M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/16)</td>
             
         </tr>
         <tr>
@@ -1284,22 +1306,22 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td>5665.KL</td>
             <td>SSTEEL</td>
             <td>Metals</td>
-            <td data-sort="0.5099999904632568">0.51</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="825600000.0">825.60M</td>
-            <td data-sort="3926.9999265670776">3,927</td>
-            <td data-sort="0.9927486202602263">0.99%</td>
-            <td>偏弱/盘整 (8/47)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (7/47)</td>
             
         </tr>
         <tr>
-            <td>5843.KL</td>
-            <td>KPS</td>
-            <td>Diversified Industrials</td>
+            <td>5932.KL</td>
+            <td>BPURI</td>
+            <td>Construction</td>
             <td data-sort="nan">nan</td>
-            <td data-sort="290200000.0">290.20M</td>
+            <td data-sort="209900000.0">209.90M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (0/9)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -1310,18 +1332,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="28100000000.0">28.10B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/13)</td>
-            
-        </tr>
-        <tr>
-            <td>6068.KL</td>
-            <td>PCCS</td>
-            <td>Personal Goods</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="64700000.0">64.70M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/24)</td>
+            <td>偏弱/盘整 (0/13)</td>
             
         </tr>
         <tr>
@@ -1339,11 +1350,11 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td>6173.KL</td>
             <td>BDB</td>
             <td>Property</td>
-            <td data-sort="0.2150000035762787">0.22</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="56200000.0">56.20M</td>
-            <td data-sort="10771.500179171562">10,772</td>
-            <td data-sort="-0.8936458069971502">-0.89%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -1354,7 +1365,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="104300000.0">104.30M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -1376,7 +1387,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="445100000.0">445.10M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (2/18)</td>
+            <td>偏弱/盘整 (0/18)</td>
             
         </tr>
         <tr>
@@ -1398,29 +1409,40 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="150200000.0">150.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (7/32)</td>
+            <td>偏弱/盘整 (3/32)</td>
             
         </tr>
         <tr>
             <td>7014.KL</td>
             <td>YLI</td>
             <td>Metals</td>
-            <td data-sort="0.2800000011920929">0.28</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="32200000.000000004">32.20M</td>
-            <td data-sort="2800.000011920929">2,800</td>
-            <td data-sort="-2.953823547992505">-2.95%</td>
-            <td>偏弱/盘整 (8/47)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (7/47)</td>
+            
+        </tr>
+        <tr>
+            <td>7016.KL</td>
+            <td>CHUAN</td>
+            <td>Building Materials</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="46400000.0">46.40M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (7/31)</td>
             
         </tr>
         <tr>
             <td>7043.KL</td>
             <td>XIN</td>
             <td>Building Materials</td>
-            <td data-sort="0.2199999988079071">0.22</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="108200000.0">108.20M</td>
-            <td data-sort="180817.99902021885">180,818</td>
-            <td data-sort="0.9940573608959802">0.99%</td>
-            <td>偏弱/盘整 (6/31)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (7/31)</td>
             
         </tr>
         <tr>
@@ -1431,7 +1453,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="105000000.0">105.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -1446,6 +1468,17 @@ function sortTable(tableId, colIndex, isNumeric) {
             
         </tr>
         <tr>
+            <td>7054.KL</td>
+            <td>AASIA</td>
+            <td>Plantation</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="69200000.0">69.20M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/40)</td>
+            
+        </tr>
+        <tr>
             <td>7078.KL</td>
             <td>AZRB</td>
             <td>Construction</td>
@@ -1453,7 +1486,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="65800000.0">65.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -1464,7 +1497,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="391100000.0">391.10M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (2/18)</td>
+            <td>偏弱/盘整 (0/18)</td>
             
         </tr>
         <tr>
@@ -1474,8 +1507,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="1.399999976158142">1.40</td>
             <td data-sort="196000000.0">196.00M</td>
             <td data-sort="30099.999487400055">30,100</td>
-            <td data-sort="1.6413492040226807">1.64%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td data-sort="1.6413626737672837">1.64%</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
@@ -1486,18 +1519,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="2423700000.0">2.42B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            
-        </tr>
-        <tr>
-            <td>7113.KL</td>
-            <td>TOPGLOV</td>
-            <td>Health Care Equipment & Services</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="6779700000.0">6.78B</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (0/12)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
@@ -1508,7 +1530,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="178000000.0">178.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (6/31)</td>
+            <td>偏弱/盘整 (7/31)</td>
             
         </tr>
         <tr>
@@ -1519,7 +1541,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="90700000.0">90.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
+            
+        </tr>
+        <tr>
+            <td>7128.KL</td>
+            <td>CAMRES</td>
+            <td>Houshold Goods</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="56100000.0">56.10M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/41)</td>
             
         </tr>
         <tr>
@@ -1530,7 +1563,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="148400000.0">148.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/24)</td>
+            <td>偏弱/盘整 (0/24)</td>
             
         </tr>
         <tr>
@@ -1541,18 +1574,40 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="9700000.0">9.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
-            <td>7168.KL</td>
-            <td>PRG</td>
-            <td>Personal Goods</td>
+            <td>7157.KL</td>
+            <td>CYL</td>
+            <td>Packaging Materials</td>
             <td data-sort="nan">nan</td>
-            <td data-sort="31900000.0">31.90M</td>
+            <td data-sort="28500000.0">28.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/24)</td>
+            <td>偏弱/盘整 (2/20)</td>
+            
+        </tr>
+        <tr>
+            <td>7176.KL</td>
+            <td>TPC</td>
+            <td>Agricultural Products</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="83200000.0">83.20M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/18)</td>
+            
+        </tr>
+        <tr>
+            <td>7197.KL</td>
+            <td>GESHEN</td>
+            <td>Industrial Materials, Components & Equipment</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="533200000.00000006">533.20M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
@@ -1563,18 +1618,29 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="139800000.0">139.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
             <td>7203.KL</td>
             <td>WANGZNG</td>
             <td>Houshold Goods</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.375">0.38</td>
             <td data-sort="63500000.0">63.50M</td>
+            <td data-sort="2287.5">2,288</td>
+            <td data-sort="-2.7207034488893873">-2.72%</td>
+            <td>偏弱/盘整 (1/41)</td>
+            
+        </tr>
+        <tr>
+            <td>7211.KL</td>
+            <td>TAFI</td>
+            <td>Houshold Goods</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="263700000.0">263.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/41)</td>
+            <td>偏弱/盘整 (1/41)</td>
             
         </tr>
         <tr>
@@ -1585,7 +1651,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="131800000.00000001">131.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/16)</td>
+            <td>偏弱/盘整 (0/16)</td>
             
         </tr>
         <tr>
@@ -1596,7 +1662,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="132800000.00000001">132.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (6/31)</td>
+            <td>偏弱/盘整 (7/31)</td>
             
         </tr>
         <tr>
@@ -1607,18 +1673,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="484000000.0">484.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
+            <td>偏弱/盘整 (4/49)</td>
             
         </tr>
         <tr>
             <td>7240.KL</td>
             <td>IHB</td>
             <td>Construction</td>
-            <td data-sort="0.12999999523162842">0.13</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="66400000.00000001">66.40M</td>
-            <td data-sort="649.9999761581421">650</td>
-            <td data-sort="0.6601583309356436">0.66%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -1629,7 +1695,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="646800000.0">646.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/47)</td>
+            <td>偏弱/盘整 (7/47)</td>
             
         </tr>
         <tr>
@@ -1640,7 +1706,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="61000000.0">61.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/20)</td>
+            <td>偏弱/盘整 (2/20)</td>
             
         </tr>
         <tr>
@@ -1651,18 +1717,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="275800000.0">275.80M</td>
             <td data-sort="430.0000071525574">430</td>
             <td data-sort="0.38836123933900474">0.39%</td>
-            <td>偏弱/盘整 (3/20)</td>
+            <td>偏弱/盘整 (2/20)</td>
             
         </tr>
         <tr>
-            <td>7439.KL</td>
-            <td>TECGUAN</td>
-            <td>Agricultural Products</td>
-            <td data-sort="1.75">1.75</td>
-            <td data-sort="77000000.0">77.00M</td>
-            <td data-sort="1925.0">1,925</td>
-            <td data-sort="-3.821749147776401">-3.82%</td>
-            <td>偏弱/盘整 (4/18)</td>
+            <td>7382.KL</td>
+            <td>GLBHD</td>
+            <td>Plantation</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="62400000.0">62.40M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/40)</td>
             
         </tr>
         <tr>
@@ -1677,6 +1743,17 @@ function sortTable(tableId, colIndex, isNumeric) {
             
         </tr>
         <tr>
+            <td>7528.KL</td>
+            <td>DKLS</td>
+            <td>Construction</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="130699999.99999999">130.70M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/75)</td>
+            
+        </tr>
+        <tr>
             <td>7595.KL</td>
             <td>MGB</td>
             <td>Construction</td>
@@ -1684,7 +1761,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="245500000.0">245.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -1694,19 +1771,19 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="0.14000000059604645">0.14</td>
             <td data-sort="42600000.0">42.60M</td>
             <td data-sort="8400.000035762787">8,400</td>
-            <td data-sort="1.644287782248311">1.64%</td>
-            <td>偏弱/盘整 (7/32)</td>
+            <td data-sort="1.644294577366824">1.64%</td>
+            <td>偏弱/盘整 (3/32)</td>
             
         </tr>
         <tr>
             <td>7692.KL</td>
             <td>MYTECH</td>
             <td>Metals</td>
-            <td data-sort="0.23499999940395355">0.23</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="61500000.0">61.50M</td>
-            <td data-sort="4699.999988079071">4,700</td>
-            <td data-sort="-0.13007763678567816">-0.13%</td>
-            <td>偏弱/盘整 (8/47)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (7/47)</td>
             
         </tr>
         <tr>
@@ -1717,7 +1794,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="191500000.0">191.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/16)</td>
+            <td>偏弱/盘整 (1/16)</td>
             
         </tr>
         <tr>
@@ -1728,7 +1805,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="32799999.999999996">32.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -1739,29 +1816,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="170800000.0">170.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/41)</td>
-            
-        </tr>
-        <tr>
-            <td>7986.KL</td>
-            <td>CNASIA</td>
-            <td>Industrial Materials, Components & Equipment</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="20200000.0">20.20M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (1/41)</td>
             
         </tr>
         <tr>
             <td>8192.KL</td>
             <td>MERCURY</td>
             <td>Construction</td>
-            <td data-sort="0.6000000238418579">0.60</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="44200000.0">44.20M</td>
-            <td data-sort="1200.0000476837158">1,200</td>
-            <td data-sort="-3.0328681451141506">-3.03%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/75)</td>
             
         </tr>
         <tr>
@@ -1772,7 +1838,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="298500000.0">298.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (6/31)</td>
+            <td>偏弱/盘整 (7/31)</td>
             
         </tr>
         <tr>
@@ -1783,7 +1849,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="64800000.0">64.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/61)</td>
+            <td>偏弱/盘整 (3/61)</td>
             
         </tr>
         <tr>
@@ -1801,11 +1867,11 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td>8613.KL</td>
             <td>ENRA</td>
             <td>Energy, Infrastructure, Equipment & Services</td>
-            <td data-sort="0.699999988079071">0.70</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="166300000.0">166.30M</td>
-            <td data-sort="2869.9999511241913">2,870</td>
-            <td data-sort="-6.127166288389173">-6.13%</td>
-            <td>偏弱/盘整 (0/26)</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/26)</td>
             
         </tr>
         <tr>
@@ -1816,7 +1882,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="94400000.0">94.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
@@ -1827,7 +1893,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="4117200000.0">4.12B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
         <tr>
@@ -1837,8 +1903,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="0.054999999701976776">0.05</td>
             <td data-sort="17200000.0">17.20M</td>
             <td data-sort="1044.9999943375587">1,045</td>
-            <td data-sort="-6.205994432880604">-6.21%</td>
-            <td>偏弱/盘整 (1/24)</td>
+            <td data-sort="-6.205996865787407">-6.21%</td>
+            <td>偏弱/盘整 (0/24)</td>
             
         </tr>
         <tr>
@@ -1849,7 +1915,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="64900000.00000001">64.90M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/16)</td>
+            <td>偏弱/盘整 (1/16)</td>
             
         </tr>
         <tr>
@@ -1867,27 +1933,27 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td>9601.KL</td>
             <td>HWGB</td>
             <td>Industrial Materials, Components & Equipment</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.08500000089406967">0.09</td>
             <td data-sort="21000000.0">21.00M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
+            <td data-sort="2210.0000232458115">2,210</td>
+            <td data-sort="5.285480155936117">5.29%</td>
+            <td>偏弱/盘整 (9/65)</td>
             
         </tr>
         <tr>
-            <td>9717.KL</td>
-            <td>SYCAL</td>
-            <td>Construction</td>
+            <td>9962.KL</td>
+            <td>GMUTUAL</td>
+            <td>Property</td>
             <td data-sort="nan">nan</td>
-            <td data-sort="68700000.0">68.70M</td>
+            <td data-sort="99500000.0">99.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td>偏弱/盘整 (12/96)</td>
             
         </tr>
     </table>
 
-    <h2>🔵 近期已突破（过去10天内触发过）— 70 只</h2>
+    <h2>🔵 近期已突破（过去10天内触发过）— 73 只</h2>
     <table id="table3">
         <tr><th onclick="sortTable('table3',0,false)">代码 ⇅</th><th onclick="sortTable('table3',1,false)">公司名称 ⇅</th><th onclick="sortTable('table3',2,false)">行业 ⇅</th><th onclick="sortTable('table3',3,true)">价格 (RM) ⇅</th><th onclick="sortTable('table3',4,true)">市值 (RM) ⇅</th><th onclick="sortTable('table3',5,true)">当日成交额 (RM) ⇅</th><th onclick="sortTable('table3',6,true)">距离EMA30% ⇅</th><th onclick="sortTable('table3',7,false)">行业趋势 ⇅</th><th onclick="sortTable('table3',8,false)">突破日期 ⇅</th><th onclick="sortTable('table3',9,true)">距今 ⇅</th><th onclick="sortTable('table3',10,true)">突破后涨跌% ⇅</th></tr>
         
@@ -1899,8 +1965,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="373900000.0">373.90M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            <td data-sort="20261221">2026-12-21</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261221">2026-12-21</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0072.KL</td>
@@ -1910,19 +1976,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="24000000.0">24.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
-            <td data-sort="20261215">2026-12-15</td><td data-sort="6">6天前</td><td data-sort="nan">nan%</td>
-        </tr>
-        <tr>
-            <td>0078.KL</td>
-            <td>GDEX</td>
-            <td>Transportation & Logistics Services</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="761600000.0">761.60M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (7/32)</td>
-            <td data-sort="20261209">2026-12-09</td><td data-sort="10">10天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (9/65)</td>
+            <td data-sort="20261215">2026-12-15</td><td data-sort="7">7天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0093.KL</td>
@@ -1932,8 +1987,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="36400000.0">36.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/27)</td>
-            <td data-sort="20261215">2026-12-15</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/27)</td>
+            <td data-sort="20261215">2026-12-15</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0126.KL</td>
@@ -1943,19 +1998,19 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="72400000.0">72.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/27)</td>
-            <td data-sort="20261215">2026-12-15</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/27)</td>
+            <td data-sort="20261215">2026-12-15</td><td data-sort="6">6天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0177.KL</td>
             <td>MIDTOWN</td>
             <td>Industrial Engineering</td>
-            <td data-sort="0.10000000149011612">0.10</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="18100000.0">18.10M</td>
-            <td data-sort="118540.00176638365">118,540</td>
-            <td data-sort="20.061836831326517">20.06%</td>
-            <td>偏弱/盘整 (4/16)</td>
-            <td data-sort="20261214">2026-12-14</td><td data-sort="5">5天前</td><td data-sort="17.64705933914052">17.65%</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/16)</td>
+            <td data-sort="20261214">2026-12-14</td><td data-sort="6">6天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0197.KL</td>
@@ -1965,8 +2020,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="52300000.0">52.30M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/41)</td>
-            <td data-sort="20261208">2026-12-08</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/41)</td>
+            <td data-sort="20261208">2026-12-08</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0207.KL</td>
@@ -1976,8 +2031,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="95100000.0">95.10M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/47)</td>
-            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (7/47)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0220.KL</td>
@@ -1987,19 +2042,19 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="103200000.0">103.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (0/26)</td>
-            <td data-sort="20261215">2026-12-15</td><td data-sort="6">6天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/26)</td>
+            <td data-sort="20261215">2026-12-15</td><td data-sort="7">7天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0260.KL</td>
             <td>PTRB</td>
             <td>Food & Beverages</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.23999999463558197">0.24</td>
             <td data-sort="133800000.00000001">133.80M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            <td data-sort="20261214">2026-12-14</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20399.999544024467">20,400</td>
+            <td data-sort="-1.7263405193066657">-1.73%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261214">2026-12-14</td><td data-sort="5">5天前</td><td data-sort="-7.692306369719372">-7.69%</td>
         </tr>
         <tr>
             <td>0262.KL</td>
@@ -2010,7 +2065,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
             <td>偏弱/盘整 (0/14)</td>
-            <td data-sort="20261218">2026-12-18</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20261218">2026-12-18</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0265.KL</td>
@@ -2021,7 +2076,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
             <td>偏弱/盘整 (0/33)</td>
-            <td data-sort="20261221">2026-12-21</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20261221">2026-12-21</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0280.KL</td>
@@ -2031,8 +2086,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="56000000.0">56.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/28)</td>
-            <td data-sort="20261221">2026-12-21</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/28)</td>
+            <td data-sort="20261221">2026-12-21</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0287.KL</td>
@@ -2043,7 +2098,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
             <td>偏弱/盘整 (2/24)</td>
-            <td data-sort="20261216">2026-12-16</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20261216">2026-12-16</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
+        </tr>
+        <tr>
+            <td>0299.KL</td>
+            <td>AGX</td>
+            <td>Transportation & Logistics Services</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="190500000.0">190.50M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (3/32)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0304.KL</td>
@@ -2053,8 +2119,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="151200000.0">151.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/28)</td>
-            <td data-sort="20261221">2026-12-21</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/28)</td>
+            <td data-sort="20261221">2026-12-21</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0359.KL</td>
@@ -2064,30 +2130,30 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="422800000.0">422.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
-            <td data-sort="20261218">2026-12-18</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/75)</td>
+            <td data-sort="20261218">2026-12-18</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0365.KL</td>
             <td>A1AKK</td>
             <td>Food & Beverages</td>
-            <td data-sort="0.18000000715255737">0.18</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="130199999.99999999">130.20M</td>
-            <td data-sort="46422.00184464455">46,422</td>
-            <td data-sort="2.98764483603669">2.99%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            <td data-sort="20261216">2026-12-16</td><td data-sort="2">2天前</td><td data-sort="0.0">0.00%</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261216">2026-12-16</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0378.KL</td>
             <td>FAMIERA</td>
             <td>Agricultural Products</td>
-            <td data-sort="0.2150000035762787">0.22</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="94500000.0">94.50M</td>
-            <td data-sort="2150.000035762787">2,150</td>
-            <td data-sort="-0.9317974885674426">-0.93%</td>
-            <td>偏弱/盘整 (4/18)</td>
-            <td data-sort="20261214">2026-12-14</td><td data-sort="4">4天前</td><td data-sort="-4.444440323629388">-4.44%</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/18)</td>
+            <td data-sort="20261214">2026-12-14</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0385.KL</td>
@@ -2098,7 +2164,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
             <td>偏弱/盘整 (2/24)</td>
-            <td data-sort="20261217">2026-12-17</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20261217">2026-12-17</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>0396.KL</td>
@@ -2108,19 +2174,30 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="215000000.0">215.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
-            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/75)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
+        </tr>
+        <tr>
+            <td>0460.KL</td>
+            <td>HSSBAKERY</td>
+            <td>Food & Beverages</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="72500000.0">72.50M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261223">2026-12-23</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>2143.KL</td>
             <td>ECM</td>
             <td>Other Financials</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.20499999821186066">0.20</td>
             <td data-sort="101500000.0">101.50M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (2/18)</td>
-            <td data-sort="20261203">2026-12-03</td><td data-sort="9">9天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="61.4999994635582">61</td>
+            <td data-sort="-2.173702726117368">-2.17%</td>
+            <td>偏弱/盘整 (0/18)</td>
+            <td data-sort="20261203">2026-12-03</td><td data-sort="9">9天前</td><td data-sort="-6.818182126057051">-6.82%</td>
         </tr>
         <tr>
             <td>2305.KL</td>
@@ -2130,7 +2207,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="542700000.0">542.70M</td>
             <td data-sort="10779.999732971191">10,780</td>
             <td data-sort="-0.36929037913379453">-0.37%</td>
-            <td>偏弱/盘整 (8/96)</td>
+            <td>偏弱/盘整 (12/96)</td>
             <td data-sort="20261112">2026-11-12</td><td data-sort="8">8天前</td><td data-sort="-3.750002384185791">-3.75%</td>
         </tr>
         <tr>
@@ -2141,8 +2218,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="250900000.0">250.90M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
-            <td data-sort="20261217">2026-12-17</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (12/96)</td>
+            <td data-sort="20261217">2026-12-17</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>4081.KL</td>
@@ -2152,30 +2229,30 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="44200000.0">44.20M</td>
             <td data-sort="119.99999731779099">120</td>
             <td data-sort="-10.093251512741245">-10.09%</td>
-            <td>偏弱/盘整 (3/31)</td>
+            <td>偏弱/盘整 (2/31)</td>
             <td data-sort="20261208">2026-12-08</td><td data-sort="9">9天前</td><td data-sort="-27.272728504228205">-27.27%</td>
         </tr>
         <tr>
             <td>4286.KL</td>
             <td>SEAL</td>
             <td>Property</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.6899999976158142">0.69</td>
             <td data-sort="281100000.0">281.10M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
-            <td data-sort="20261216">2026-12-16</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="6899.999976158142">6,900</td>
+            <td data-sort="1.153966687775718">1.15%</td>
+            <td>偏弱/盘整 (12/96)</td>
+            <td data-sort="20261216">2026-12-16</td><td data-sort="5">5天前</td><td data-sort="0.0">0.00%</td>
         </tr>
         <tr>
             <td>4359.KL</td>
             <td>TURIYA</td>
             <td>Semiconductors</td>
-            <td data-sort="0.2800000011920929">0.28</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="43500000.0">43.50M</td>
-            <td data-sort="952.0000040531158">952</td>
-            <td data-sort="19.092035576873503">19.09%</td>
-            <td>偏弱/盘整 (1/19)</td>
-            <td data-sort="20261216">2026-12-16</td><td data-sort="4">4天前</td><td data-sort="12.000000476837158">12.00%</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/19)</td>
+            <td data-sort="20261216">2026-12-16</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>4707.KL</td>
@@ -2185,8 +2262,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="21500000000.0">21.50B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>4847.KL</td>
@@ -2196,8 +2273,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="119200000.0">119.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
-            <td data-sort="20261216">2026-12-16</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/75)</td>
+            <td data-sort="20261216">2026-12-16</td><td data-sort="6">6天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5006.KL</td>
@@ -2207,8 +2284,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="346000000.0">346.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
-            <td data-sort="20261217">2026-12-17</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/75)</td>
+            <td data-sort="20261217">2026-12-17</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5021.KL</td>
@@ -2218,8 +2295,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="98300000.0">98.30M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (6/31)</td>
-            <td data-sort="20261221">2026-12-21</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (7/31)</td>
+            <td data-sort="20261221">2026-12-21</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5072.KL</td>
@@ -2229,8 +2306,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="436900000.0">436.90M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/47)</td>
-            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (7/47)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5073.KL</td>
@@ -2240,19 +2317,19 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="434200000.0">434.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/96)</td>
-            <td data-sort="20261218">2026-12-18</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (12/96)</td>
+            <td data-sort="20261218">2026-12-18</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5094.KL</td>
             <td>CSCSTEL</td>
             <td>Metals</td>
-            <td data-sort="1.2599999904632568">1.26</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="475000000.0">475.00M</td>
-            <td data-sort="92861.99929714203">92,862</td>
-            <td data-sort="1.6423603414286843">1.64%</td>
-            <td>偏弱/盘整 (8/47)</td>
-            <td data-sort="20261221">2026-12-21</td><td data-sort="1">1天前</td><td data-sort="0.0">0.00%</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (7/47)</td>
+            <td data-sort="20261221">2026-12-21</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5102.KL</td>
@@ -2262,8 +2339,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="3865500000.0">3.87B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5115.KL</td>
@@ -2273,8 +2350,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="104700000.0">104.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (0/26)</td>
-            <td data-sort="20261218">2026-12-18</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/26)</td>
+            <td data-sort="20261223">2026-12-23</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5202.KL</td>
@@ -2284,30 +2361,30 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="471000000.0">471.00M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            <td data-sort="20261215">2026-12-15</td><td data-sort="6">6天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261215">2026-12-15</td><td data-sort="7">7天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5220.KL</td>
             <td>GLOTEC</td>
             <td>Industrial Materials, Components & Equipment</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.8999999761581421">0.90</td>
             <td data-sort="254300000.0">254.30M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
-            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="23399.999380111694">23,400</td>
+            <td data-sort="5.212852609874886">5.21%</td>
+            <td>偏弱/盘整 (9/65)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="0.558658697003811">0.56%</td>
         </tr>
         <tr>
             <td>5231.KL</td>
             <td>PBSB</td>
             <td>Consumer Services</td>
-            <td data-sort="0.10499999672174454">0.10</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="73000000.0">73.00M</td>
-            <td data-sort="11864.999629557133">11,865</td>
-            <td data-sort="-2.8573038002150235">-2.86%</td>
-            <td>偏弱/盘整 (3/28)</td>
-            <td data-sort="20261210">2026-12-10</td><td data-sort="4">4天前</td><td data-sort="-8.69565668088043">-8.70%</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/28)</td>
+            <td data-sort="20261210">2026-12-10</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5305.KL</td>
@@ -2318,7 +2395,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
             <td>偏弱/盘整 (2/24)</td>
-            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5306.KL</td>
@@ -2328,19 +2405,19 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="3751600000.0">3.75B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5308.KL</td>
             <td>SENFONG</td>
             <td>Industrial Services</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.7300000190734863">0.73</td>
             <td data-sort="505200000.0">505.20M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/61)</td>
-            <td data-sort="20261217">2026-12-17</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="164250.00429153442">164,250</td>
+            <td data-sort="2.2753116181090736">2.28%</td>
+            <td>偏弱/盘整 (3/61)</td>
+            <td data-sort="20261217">2026-12-17</td><td data-sort="4">4天前</td><td data-sort="0.6896544920278584">0.69%</td>
         </tr>
         <tr>
             <td>5328.KL</td>
@@ -2350,8 +2427,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="780700000.0">780.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            <td data-sort="20261216">2026-12-16</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261216">2026-12-16</td><td data-sort="6">6天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5341.KL</td>
@@ -2362,7 +2439,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
             <td>偏弱/盘整 (0/12)</td>
-            <td data-sort="20261218">2026-12-18</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20261223">2026-12-23</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5345.KL</td>
@@ -2371,31 +2448,42 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="0.3100000023841858">0.31</td>
             <td data-sort="118800000.0">118.80M</td>
             <td data-sort="14353.000110387802">14,353</td>
-            <td data-sort="9.773786373529674">9.77%</td>
-            <td>偏弱/盘整 (8/75)</td>
+            <td data-sort="9.773787279158213">9.77%</td>
+            <td>偏弱/盘整 (4/75)</td>
             <td data-sort="20261208">2026-12-08</td><td data-sort="5">5天前</td><td data-sort="6.896555622182589">6.90%</td>
         </tr>
         <tr>
             <td>5568.KL</td>
             <td>APB</td>
             <td>Industrial Engineering</td>
-            <td data-sort="0.1599999964237213">0.16</td>
+            <td data-sort="nan">nan</td>
             <td data-sort="21200000.0">21.20M</td>
-            <td data-sort="18975.999575853348">18,976</td>
-            <td data-sort="6.250043324212406">6.25%</td>
-            <td>偏弱/盘整 (4/16)</td>
-            <td data-sort="20261210">2026-12-10</td><td data-sort="7">7天前</td><td data-sort="0.0">0.00%</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/16)</td>
+            <td data-sort="20261210">2026-12-10</td><td data-sort="8">8天前</td><td data-sort="nan">nan%</td>
+        </tr>
+        <tr>
+            <td>5606.KL</td>
+            <td>IGBB</td>
+            <td>Property</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="4706000000.0">4.71B</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (12/96)</td>
+            <td data-sort="20261223">2026-12-23</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>5843.KL</td>
             <td>KPS</td>
             <td>Diversified Industrials</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.5950000286102295">0.60</td>
             <td data-sort="290200000.0">290.20M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
+            <td data-sort="39984.00192260742">39,984</td>
+            <td data-sort="-1.9101004662982857">-1.91%</td>
             <td>偏弱/盘整 (0/9)</td>
-            <td data-sort="20261218">2026-12-18</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20261218">2026-12-18</td><td data-sort="3">3天前</td><td data-sort="-3.2520293685164203">-3.25%</td>
         </tr>
         <tr>
             <td>6203.KL</td>
@@ -2405,8 +2493,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="104300000.0">104.30M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            <td data-sort="20261218">2026-12-18</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261218">2026-12-18</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>6254.KL</td>
@@ -2416,8 +2504,19 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="17700000.0">17.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (7/32)</td>
-            <td data-sort="20261202">2026-12-02</td><td data-sort="9">9天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (3/32)</td>
+            <td data-sort="20261202">2026-12-02</td><td data-sort="10">10天前</td><td data-sort="nan">nan%</td>
+        </tr>
+        <tr>
+            <td>6599.KL</td>
+            <td>AEON</td>
+            <td>Retailers</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="1397000000.0">1.40B</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/24)</td>
+            <td data-sort="20261223">2026-12-23</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>7018.KL</td>
@@ -2427,7 +2526,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="6000000.0">6.00M</td>
             <td data-sort="44.99999899417162">45</td>
             <td data-sort="-49.14301337190518">-49.14%</td>
-            <td>偏弱/盘整 (4/61)</td>
+            <td>偏弱/盘整 (3/61)</td>
             <td data-sort="20261211">2026-12-11</td><td data-sort="3">3天前</td><td data-sort="-66.66666666666666">-66.67%</td>
         </tr>
         <tr>
@@ -2439,7 +2538,7 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
             <td>偏弱/盘整 (2/24)</td>
-            <td data-sort="20261218">2026-12-18</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20261218">2026-12-18</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>7078.KL</td>
@@ -2449,8 +2548,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="65800000.0">65.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
-            <td data-sort="20261214">2026-12-14</td><td data-sort="7">7天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/75)</td>
+            <td data-sort="20261223">2026-12-23</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>7082.KL</td>
@@ -2460,8 +2559,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="391100000.0">391.10M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (2/18)</td>
-            <td data-sort="20261215">2026-12-15</td><td data-sort="4">4天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/18)</td>
+            <td data-sort="20261223">2026-12-23</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>7103.KL</td>
@@ -2471,8 +2570,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="2423700000.0">2.42B</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (5/49)</td>
-            <td data-sort="20261216">2026-12-16</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261216">2026-12-16</td><td data-sort="6">6天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>7140.KL</td>
@@ -2481,8 +2580,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="0.5049999952316284">0.50</td>
             <td data-sort="127600000.0">127.60M</td>
             <td data-sort="1161.4999890327454">1,161</td>
-            <td data-sort="3.132998916293532">3.13%</td>
-            <td>偏弱/盘整 (6/31)</td>
+            <td data-sort="3.132998654022194">3.13%</td>
+            <td>偏弱/盘整 (7/31)</td>
             <td data-sort="20261215">2026-12-15</td><td data-sort="3">3天前</td><td data-sort="0.9999990463256836">1.00%</td>
         </tr>
         <tr>
@@ -2493,41 +2592,52 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="9700000.0">9.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
-            <td data-sort="20261207">2026-12-07</td><td data-sort="6">6天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (9/65)</td>
+            <td data-sort="20261207">2026-12-07</td><td data-sort="7">7天前</td><td data-sort="nan">nan%</td>
+        </tr>
+        <tr>
+            <td>7157.KL</td>
+            <td>CYL</td>
+            <td>Packaging Materials</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="28500000.0">28.50M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (2/20)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>7168.KL</td>
             <td>PRG</td>
             <td>Personal Goods</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.0949999988079071">0.09</td>
             <td data-sort="31900000.0">31.90M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (1/24)</td>
-            <td data-sort="20261218">2026-12-18</td><td data-sort="3">3天前</td><td data-sort="nan">nan%</td>
-        </tr>
-        <tr>
-            <td>7173.KL</td>
-            <td>TOYOVEN</td>
-            <td>Chemicals</td>
-            <td data-sort="nan">nan</td>
-            <td data-sort="33200000.000000004">33.20M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
+            <td data-sort="4873.4999388456345">4,873</td>
+            <td data-sort="-3.161952849210555">-3.16%</td>
             <td>偏弱/盘整 (0/24)</td>
-            <td data-sort="20261209">2026-12-09</td><td data-sort="10">10天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20261218">2026-12-18</td><td data-sort="3">3天前</td><td data-sort="-5.000002607703171">-5.00%</td>
         </tr>
         <tr>
-            <td>7471.KL</td>
-            <td>EDEN</td>
-            <td>Renewable Energy Electricity</td>
+            <td>7211.KL</td>
+            <td>TAFI</td>
+            <td>Houshold Goods</td>
             <td data-sort="nan">nan</td>
-            <td data-sort="80900000.0">80.90M</td>
+            <td data-sort="263700000.0">263.70M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (0/2)</td>
-            <td data-sort="20261207">2026-12-07</td><td data-sort="10">10天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/41)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
+        </tr>
+        <tr>
+            <td>7237.KL</td>
+            <td>PWROOT</td>
+            <td>Food & Beverages</td>
+            <td data-sort="nan">nan</td>
+            <td data-sort="484000000.0">484.00M</td>
+            <td data-sort="nan">数据缺失</td>
+            <td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/49)</td>
+            <td data-sort="20261223">2026-12-23</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>7676.KL</td>
@@ -2536,8 +2646,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="0.14000000059604645">0.14</td>
             <td data-sort="42600000.0">42.60M</td>
             <td data-sort="8400.000035762787">8,400</td>
-            <td data-sort="1.644287782248311">1.64%</td>
-            <td>偏弱/盘整 (7/32)</td>
+            <td data-sort="1.644294577366824">1.64%</td>
+            <td>偏弱/盘整 (3/32)</td>
             <td data-sort="20261207">2026-12-07</td><td data-sort="3">3天前</td><td data-sort="0.0">0.00%</td>
         </tr>
         <tr>
@@ -2548,19 +2658,19 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="170800000.0">170.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/41)</td>
-            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/41)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>7986.KL</td>
             <td>CNASIA</td>
             <td>Industrial Materials, Components & Equipment</td>
-            <td data-sort="nan">nan</td>
+            <td data-sort="0.09000000357627869">0.09</td>
             <td data-sort="20200000.0">20.20M</td>
-            <td data-sort="nan">数据缺失</td>
-            <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
-            <td data-sort="20261204">2026-12-04</td><td data-sort="8">8天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="990.0000393390656">990</td>
+            <td data-sort="10.01910490850484">10.02%</td>
+            <td>偏弱/盘整 (9/65)</td>
+            <td data-sort="20261204">2026-12-04</td><td data-sort="8">8天前</td><td data-sort="5.882356034843122">5.88%</td>
         </tr>
         <tr>
             <td>8435.KL</td>
@@ -2570,8 +2680,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="298500000.0">298.50M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (6/31)</td>
-            <td data-sort="20261203">2026-12-03</td><td data-sort="7">7天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (7/31)</td>
+            <td data-sort="20261203">2026-12-03</td><td data-sort="8">8天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>8486.KL</td>
@@ -2581,8 +2691,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="64800000.0">64.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (4/61)</td>
-            <td data-sort="20261209">2026-12-09</td><td data-sort="7">7天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (3/61)</td>
+            <td data-sort="20261209">2026-12-09</td><td data-sort="8">8天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>8648.KL</td>
@@ -2592,8 +2702,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="94400000.0">94.40M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/65)</td>
-            <td data-sort="20261222">2026-12-22</td><td data-sort="1">1天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (9/65)</td>
+            <td data-sort="20261222">2026-12-22</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>8877.KL</td>
@@ -2603,8 +2713,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="533799999.99999994">533.80M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
-            <td data-sort="20261211">2026-12-11</td><td data-sort="8">8天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (4/75)</td>
+            <td data-sort="20261211">2026-12-11</td><td data-sort="9">9天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>9016.KL</td>
@@ -2614,8 +2724,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="64900000.00000001">64.90M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (3/16)</td>
-            <td data-sort="20261130">2026-11-30</td><td data-sort="8">8天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (1/16)</td>
+            <td data-sort="20261130">2026-11-30</td><td data-sort="9">9天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>9199.KL</td>
@@ -2624,8 +2734,8 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="2.4800000190734863">2.48</td>
             <td data-sort="99000000.0">99.00M</td>
             <td data-sort="744.0000057220459">744</td>
-            <td data-sort="3.575751468876392">3.58%</td>
-            <td>偏弱/盘整 (8/47)</td>
+            <td data-sort="3.5762633551546905">3.58%</td>
+            <td>偏弱/盘整 (7/47)</td>
             <td data-sort="20261126">2026-11-26</td><td data-sort="4">4天前</td><td data-sort="3.3333300219643105">3.33%</td>
         </tr>
         <tr>
@@ -2637,29 +2747,18 @@ function sortTable(tableId, colIndex, isNumeric) {
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
             <td>偏弱/盘整 (0/33)</td>
-            <td data-sort="20261215">2026-12-15</td><td data-sort="5">5天前</td><td data-sort="nan">nan%</td>
+            <td data-sort="20261215">2026-12-15</td><td data-sort="6">6天前</td><td data-sort="nan">nan%</td>
         </tr>
         <tr>
             <td>9466.KL</td>
             <td>KKB</td>
             <td>Industrial Engineering</td>
-            <td data-sort="1.2400000095367432">1.24</td>
-            <td data-sort="303200000.0">303.20M</td>
-            <td data-sort="5456.00004196167">5,456</td>
-            <td data-sort="0.2973522605868407">0.30%</td>
-            <td>偏弱/盘整 (4/16)</td>
-            <td data-sort="20261221">2026-12-21</td><td data-sort="1">1天前</td><td data-sort="-1.5873000855468575">-1.59%</td>
-        </tr>
-        <tr>
-            <td>9717.KL</td>
-            <td>SYCAL</td>
-            <td>Construction</td>
             <td data-sort="nan">nan</td>
-            <td data-sort="68700000.0">68.70M</td>
+            <td data-sort="303200000.0">303.20M</td>
             <td data-sort="nan">数据缺失</td>
             <td data-sort="nan">nan%</td>
-            <td>偏弱/盘整 (8/75)</td>
-            <td data-sort="20261118">2026-11-18</td><td data-sort="10">10天前</td><td data-sort="nan">nan%</td>
+            <td>偏弱/盘整 (0/16)</td>
+            <td data-sort="20261221">2026-12-21</td><td data-sort="2">2天前</td><td data-sort="nan">nan%</td>
         </tr>
     </table>
 </body>
